@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Standalone Morning Market Dashboard Generator (Latest All-in-One)
+Standalone Financial Market Dashboard Generator (Latest All-in-One)
 - Left column:  US Macro (10 cards) + Top 10 High-Impact US Investment News
 - Right column: Singapore (STI, SGD/USD, SGD/MYR + Top 10 SG News)
                 Malaysia  (FBM KLCI, USD/MYR + Top 10 MY News)
