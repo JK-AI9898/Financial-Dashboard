@@ -6,12 +6,12 @@
       {
         "key": "sp500",
         "label": "S&P 500",
-        "price": 7196.60009765625,
-        "change": 222.52001953125,
-        "pct_change": 3.190671988829172,
+        "price": 7213.33984375,
+        "change": 16.73974609375,
+        "pct_change": 0.23260631223904898,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (^GSPC)",
         "is_vix": false,
         "is_yield": false
@@ -19,12 +19,12 @@
       {
         "key": "nasdaq",
         "label": "Nasdaq Composite",
-        "price": 24420.17578125,
-        "change": 971.67578125,
-        "pct_change": 4.143871809497409,
+        "price": 24432.29296875,
+        "change": 12.11328125,
+        "pct_change": 0.04960357132916776,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (^IXIC)",
         "is_vix": false,
         "is_yield": false
@@ -32,12 +32,12 @@
       {
         "key": "dji",
         "label": "Dow Jones (DJI)",
-        "price": 48973.7890625,
-        "change": 1057.3671875,
-        "pct_change": 2.2066906211368686,
+        "price": 49229.75,
+        "change": 255.9609375,
+        "pct_change": 0.5226488339984159,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (^DJI)",
         "is_vix": false,
         "is_yield": false
@@ -45,12 +45,12 @@
       {
         "key": "gold",
         "label": "Gold (XAU/USD)",
-        "price": 3713.699951171875,
-        "change": 74.89990234375,
-        "pct_change": 2.0583681801332148,
+        "price": 3649.60009765625,
+        "change": -85.0,
+        "pct_change": -2.2760134359056026,
         "unit": "USD/oz",
         "decimals": 2,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (GC=F)",
         "is_vix": false,
         "is_yield": false
@@ -58,12 +58,12 @@
       {
         "key": "dxy",
         "label": "DXY Index",
-        "price": 106.03099822998047,
-        "change": -0.5890045166015625,
-        "pct_change": -0.5524334097059893,
+        "price": 106.37300109863281,
+        "change": 0.322998046875,
+        "pct_change": 0.3045714640077478,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (DX-Y.NYB)",
         "is_vix": false,
         "is_yield": false
@@ -71,12 +71,12 @@
       {
         "key": "vix",
         "label": "VIX Volatility",
-        "price": 20.3799991607666,
-        "change": -3.3900012969970703,
-        "pct_change": -14.261679561263282,
+        "price": 19.75,
+        "change": -0.6299991607666016,
+        "pct_change": -3.0912619563763704,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (^VIX)",
         "is_vix": true,
         "is_yield": false
@@ -84,12 +84,12 @@
       {
         "key": "cocoa",
         "label": "Cocoa Price",
-        "price": 5420.0,
-        "change": 225.0,
-        "pct_change": 4.331087584215592,
+        "price": 5615.0,
+        "change": 217.0,
+        "pct_change": 4.020007410151908,
         "unit": "USD/MT",
         "decimals": 0,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (CC=F)",
         "is_vix": false,
         "is_yield": false
@@ -97,26 +97,26 @@
       {
         "key": "fcpo",
         "label": "FCPO (Palm Oil)",
-        "price": 1045.0,
-        "change": 8.5,
-        "pct_change": 0.8200675349734683,
+        "price": 1060.75,
+        "change": 15.75,
+        "pct_change": 1.507177033492823,
         "unit": "USD/MT",
         "decimals": 0,
-        "as_of": "Close: 2026-12-16",
+        "as_of": "Close: 2026-12-17",
         "tag": "yfinance (CPO=F)",
         "is_vix": false,
         "is_yield": false,
-        "extra_note": "≈ MYR 4,368/MT (USD/MYR 4.180)"
+        "extra_note": "≈ MYR 4,436/MT (USD/MYR 4.182)"
       },
       {
         "key": "wti",
         "label": "WTI Crude Oil",
-        "price": 80.56999969482422,
-        "change": 2.2300033569335938,
-        "pct_change": 2.8465706678301315,
+        "price": 80.87000274658203,
+        "change": -0.6399993896484375,
+        "pct_change": -0.7851789631642807,
         "unit": "USD/bbl",
         "decimals": 2,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (CL=F)",
         "is_vix": false,
         "is_yield": false
@@ -124,12 +124,12 @@
       {
         "key": "us10y",
         "label": "US 10Y Bond Yield",
-        "price": 4.970999717712402,
-        "change": 0.07599973678588867,
-        "pct_change": 1.5525993275183554,
+        "price": 4.986999988555908,
+        "change": 0.015999794006347656,
+        "pct_change": 0.3218626710956597,
         "unit": "%",
         "decimals": 2,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (^TNX)",
         "is_vix": false,
         "is_yield": true
@@ -139,30 +139,30 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 07:16 SGT"
+    "fetched_at": "2026-12-18 23:05 SGT"
   },
   "us_news": {
     "source": "10-Source US Bank (Reuters · Bloomberg · WSJ · CNBC · FT · MarketWatch · Barron's · Yahoo · Morningstar · Economist)",
     "delayed": false,
     "items": [
       {
-        "title": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "summary": "(Updates with index/price moves, macroeconomic data, and company/geopolitical from the first paragra",
-        "ts": 1797545578.0,
-        "published_sgt": "2026-12-18 06:12 SGT",
-        "score": 25.5,
+        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+        "source": "CNBC Finance",
+        "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+        "ts": 1797605296.0,
+        "published_sgt": "2026-12-18 22:48 SGT",
+        "score": 22.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-        "source": "CNBC Finance",
-        "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-        "ts": 1797536459.0,
-        "published_sgt": "2026-12-18 03:40 SGT",
-        "score": 20.0,
+        "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+        "source": "Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5\" target=\"_blank\">Gold he",
+        "ts": 1797597925.0,
+        "published_sgt": "2026-12-18 20:45 SGT",
+        "score": 22.0,
         "impact": "HIGH IMPACT"
       },
       {
@@ -176,13 +176,63 @@
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As  Palantir Leads New Buys; Micron Falls Late On Earnings",
-        "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
+        "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+        "source": "Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5\" target=\"_blan",
+        "ts": 1797478800.0,
+        "published_sgt": "2026-12-17 11:40 SGT",
+        "score": 19.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+        "source": "Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5\" target=\"_blank\">Gold dips to two-week low as dollar, yields rise;",
+        "ts": 1797437677.0,
+        "published_sgt": "2026-12-17 00:14 SGT",
+        "score": 19.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+        "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-rises.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
-        "ts": 1797548959.0,
-        "published_sgt": "2026-12-18 07:09 SGT",
+        "summary": "The Dow Jones index rises Friday ahead of a key inflation survey. Micron stock dives on earnings just after the market open.",
+        "ts": 1797605189.0,
+        "published_sgt": "2026-12-18 22:46 SGT",
         "score": 18.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
+        "source": "Bloomberg.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5\" target=",
+        "ts": 1797587484.0,
+        "published_sgt": "2026-12-18 17:51 SGT",
+        "score": 18.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+        "source": "CNBC Finance",
+        "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+        "ts": 1797536459.0,
+        "published_sgt": "2026-12-18 03:40 SGT",
+        "score": 18.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Repligen Corporation (RGEN) Rallied as Organic Revenue Growth Hits Upper End of Guidance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/repligen-corporation-rgen-rallied-organic-144623637.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "summary": "TimesSquare Capital Management, an equity investment management company, released its Q3 2026 investor letter for “TimesSquare Small Cap Growth Fund.” The letter can be downloaded here. U.S. equity markets were mixed in Q3 2026, driven by the Federal Reserve’s tightening cycle, rising Treasury yield",
+        "ts": 1797605183.0,
+        "published_sgt": "2026-12-18 22:46 SGT",
+        "score": 17.5,
         "impact": "HIGH IMPACT"
       },
       {
@@ -194,65 +244,13 @@
         "published_sgt": "2026-12-16 04:34 SGT",
         "score": 17.5,
         "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-        "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-        "source": "CNBC Economy",
-        "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
-        "ts": 1797246452.0,
-        "published_sgt": "2026-12-14 19:07 SGT",
-        "score": 17.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE?oc=5",
-        "source": "Reuters",
-        "summary": "Bank of England set to raise rates even as slowdown signs gather  Reuters",
-        "ts": 1797509313.0,
-        "published_sgt": "2026-12-17 20:08 SGT",
-        "score": 17.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-        "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-        "source": "CNBC Economy",
-        "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-        "ts": 1797465661.0,
-        "published_sgt": "2026-12-17 08:01 SGT",
-        "score": 17.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "November Retail Sales Hold Up, Clearing Path for January Interest Rate Hike",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3JrWGJxZ1Y0d29jUm9Db2xBN1poMk43Z054NHFoM3JFaHZ5RHRzMlhKRWw3eGY4ZzJUNHQ1Nm80MVlFUGdwZm5DNUthZ2ttZ1FnSlRSY2JyUUk0VmhEeVcwUE1KUGxxMFlCb0dfQUpGMUVyRnBkNU01VkZ5eDAyZnhUZXlRYVhHSnc?oc=5",
-        "source": "Barron's",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3JrWGJxZ1Y0d29jUm9Db2xBN1poMk43Z054NHFoM3JFaHZ5RHRzMlhKRWw3eGY4ZzJUNHQ1Nm80MVlFUGdwZm5DNUthZ2ttZ1FnSlRSY2JyUUk0VmhEeVcwUE1KUGxxMFlCb0dfQUpGMUVyRnBkNU01VkZ5eDAyZnhUZXlRYVhHSnc?oc=5\" target=\"_blank\">November Retail Sales Hold Up, Clearing ",
-        "ts": 1797436020.0,
-        "published_sgt": "2026-12-16 23:47 SGT",
-        "score": 15.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang",
-        "url": "https://nypost.com/2026/12/17/business/dow-soars-1000-points-as-investors-rush-back-to-ai-tech-trade-following-lutnicks-defense-of-jensen-huang/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "summary": "Thursday saw a relief rally hit the markets.",
-        "ts": 1797546989.0,
-        "published_sgt": "2026-12-18 06:36 SGT",
-        "score": 15.0,
-        "impact": "HIGH IMPACT"
       }
     ],
-    "notes": [
-      "Reuters · Bloomberg · WSJ · FT: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Awsj.com%20OR%20site%3Aft.com%29%20%28markets%20OR%20Federal%20Reserve%20OR%20Treasury%20OR%20inflation%20OR%20%22S%26P%20500%22%20OR%20Nasdaq%20OR%20gold%20OR%20oil%20OR%20tariff%20OR%20earnings%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en"
-    ],
+    "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 07:16 SGT"
+    "fetched_at": "2026-12-18 23:05 SGT"
   },
   "sg_market": {
     "source": "yfinance (Yahoo)",
@@ -260,32 +258,32 @@
     "items": [
       {
         "label": "Straits Times Index (STI)",
-        "price": 4754.7998046875,
-        "change": -4.72021484375,
-        "pct_change": -0.09917417774019321,
+        "price": 4705.43017578125,
+        "change": 17.580078125,
+        "pct_change": 0.3750136578340972,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-16",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (^STI)"
       },
       {
         "label": "SGD/USD",
-        "price": 0.7686336040496826,
-        "change": -0.0005320906639099121,
-        "pct_change": -0.06917763852014253,
+        "price": 0.767406702041626,
+        "change": 0.00044733285903930664,
+        "pct_change": 0.058325496370957304,
         "unit": "USD",
         "decimals": 4,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (SGDUSD=X)"
       },
       {
         "label": "SGD/MYR",
-        "price": 3.2132999897003174,
-        "change": 0.0012159347534179688,
-        "pct_change": 0.037855010411241244,
+        "price": 3.211899995803833,
+        "change": 0.0062999725341796875,
+        "pct_change": 0.19653021239230684,
         "unit": "MYR",
         "decimals": 4,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (SGDMYR=X)"
       }
     ],
@@ -293,20 +291,30 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 07:16 SGT"
+    "fetched_at": "2026-12-18 23:05 SGT"
   },
   "sg_news": {
     "source": "10-Source SG Bank (Business Times · Edge SG · CNA · Straits Times · SGX · DealStreetAsia · Money FM · Nikkei · Bloomberg · Reuters)",
     "delayed": false,
     "items": [
       {
-        "title": "DBS slips below S$60 as Singapore banks drag STI lower",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3BodVBRR2RRUDNObkdsbGRGWWNYa3Y3WFBGUDFPLXN1S3dqN2JfUG9TcXp6YkpPZ3VPLUJ1T1pIUVlvcGVOVzgyZG9DUjZSTno3ZG5YaG4tb2daYVlvYlE1NENkMnBFMVYxdHhBYXhZQjVESGVKMWsyVjhOMnBjNTUxQlJBeWFiYUZXZE1JMlppM3VnTXBCQ1ZpN21IU1pLQzhn?oc=5",
-        "source": "The Business Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3BodVBRR2RRUDNObkdsbGRGWWNYa3Y3WFBGUDFPLXN1S3dqN2JfUG9TcXp6YkpPZ3VPLUJ1T1pIUVlvcGVOVzgyZG9DUjZSTno3ZG5YaG4tb2daYVlvYlE1NENkMnBFMVYxdHhBYXhZQjVESGVKMWsyVjhOMnBjNTUxQlJBeWFiYUZXZE1JMlppM3VnTXBCQ1ZpN21IU1pLQzhn?oc=5\" target=\"_blank\">DBS sli",
-        "ts": 1797474960.0,
-        "published_sgt": "2026-12-17 10:36 SGT",
-        "score": 20.5,
+        "title": "Too ‘Scottish’ to be Canadian? Whisky maker loses bid to register Dunrobin trademark in Singapore",
+        "url": "https://www.straitstimes.com/business/too-scottish-to-be-canadian-whisky-maker-loses-bid-to-register-dunrobin-trademark-in-singapore",
+        "source": "The Straits Times",
+        "summary": "<p>The village where Dunrobin Distilleries began operations was itself named after a castle in the Scottish Highlands..</p>",
+        "ts": 1797588300.0,
+        "published_sgt": "2026-12-18 18:05 SGT",
+        "score": 16.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Straits Times Index (STI)",
+        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQMlhZQkxSS043cFM2OF9mOEhRcEJ0UlZNY0ZhQzRWRy1YMGJzbnZEbTFVTTJ3SDlXZ0E5WTVJQXV1a0tfWHFaYmI2NWdhcS1pYm9UZ3NrU0ZjUFZnaHAtV1FpV1B4WkdKa1ZGaE9ockxDN1RkNDZ0eHh3YlBIVmstMGRJeVlnM1lmTHpDdTMtYVhiQ0lNbHFfYTRMZTBNbG1tY01qdFJrcFUtcHFhcHgzc2cybHFGTXY1bGFwQU5SRXJQQ21XNFlyN2NrMnVJLTQ1d1V3cUJsbTJLRm9GMzZlT3M5MFRFZlVFYkh6c2psZGtnMks1UHprTWRYdmhrZjJhRkU2bGN6SWM0X2U2VXBzT3N4OVpfalR5YzU3QldhSG00TVQwZTBmX2FuT2p6dzVSTkRQOWl2anFxWVU1NzE0dE5Rb2RIVXp6NWdReWtRRjJOQ205TlFpbXdyUExFc0hwcng5a3VnMk02bXVLb0hjNndOVUhfMUU?oc=5",
+        "source": "Singapore Exchange (SGX)",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wJBVV95cUxQMlhZQkxSS043cFM2OF9mOEhRcEJ0UlZNY0ZhQzRWRy1YMGJzbnZEbTFVTTJ3SDlXZ0E5WTVJQXV1a0tfWHFaYmI2NWdhcS1pYm9UZ3NrU0ZjUFZnaHAtV1FpV1B4WkdKa1ZGaE9ockxDN1RkNDZ0eHh3YlBIVmstMGRJeVlnM1lmTHpDdTMtYVhiQ0lNbHFfYTRMZTBNbG1tY01qdFJrcFUtcHFhcHgzc2cybHFGTXY1bG",
+        "ts": 1797552818.0,
+        "published_sgt": "2026-12-18 08:13 SGT",
+        "score": 16.0,
         "impact": "HIGH IMPACT"
       },
       {
@@ -316,27 +324,17 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjR1dUtJQjB1RnVZaDhRRmtWcWxDNDhlZXdiNHhXNldWclEydlZWU0JoWUxFbUIwTFgyRm9OTFg2ZzNXcFU3VW1oa0ZiZlFLU1FhbEVDLXZPa3JKdDNST2pNRXJPakNnZUtKN2xPaG1OM19GbWpRWVZQaktJSE45Z1YtVnh0ZEVRT1dfZVdycFBlcXI3MWZVelJJeU01NXJzTVpJX3UwSGxqbDA?oc=5\" target=\"_bla",
         "ts": 1797508108.0,
         "published_sgt": "2026-12-17 19:48 SGT",
-        "score": 17.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Singapore banks’ lacklustre showing drags STI; index sinks 1.4%",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzJXV3BJeGZlY0pMeE5VYnlId0FFQ290QUg3Z2dYQWxQNDZmNGNJd040dHdlT0Npbk4zamgweEFpWFgtUlNrVGRaOURiVUtZT1gzc0M3XzIzeFlITnI0ZFRkZDMtNUxWMjJnamxfNVhseDR4OVVIc2pyNXhQRS1EZlY5R2dHMm5JSFdIeXRtZWdsVWltdVFpWjJKeU1neTRLZTltNUtFdVplNnNzemZTMw?oc=5",
-        "source": "The Business Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzJXV3BJeGZlY0pMeE5VYnlId0FFQ290QUg3Z2dYQWxQNDZmNGNJd040dHdlT0Npbk4zamgweEFpWFgtUlNrVGRaOURiVUtZT1gzc0M3XzIzeFlITnI0ZFRkZDMtNUxWMjJnamxfNVhseDR4OVVIc2pyNXhQRS1EZlY5R2dHMm5JSFdIeXRtZWdsVWltdVFpWjJKeU1neTRLZTltNUtFdVplNnNzemZTMw?oc=5\" targe",
-        "ts": 1797502980.0,
-        "published_sgt": "2026-12-17 18:23 SGT",
-        "score": 17.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "SGX’s Ng Yao Loong takes stock of Singapore’s EQDP roll-out",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2RCNXZ5cm1UbWZIa24ycnA1QkhsbWFQYmJhYkUtazQ4YVNvd0x0Y3RlVTlyUFlhQ0RlVEZLOFpFei1OY2VaVHMzQjg3VGlPdDN6QlJkblQydzkteHhsNUxrRDY3ZHJ3cTliel96cHBrR3h0dzJVdjNGNzVjSGJjNHZSckowZUY5VmhuTnRtLTlLRDhTQTZ5Mi1uTHFnYzVMeHJva2FteDk?oc=5",
-        "source": "The Business Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2RCNXZ5cm1UbWZIa24ycnA1QkhsbWFQYmJhYkUtazQ4YVNvd0x0Y3RlVTlyUFlhQ0RlVEZLOFpFei1OY2VaVHMzQjg3VGlPdDN6QlJkblQydzkteHhsNUxrRDY3ZHJ3cTliel96cHBrR3h0dzJVdjNGNzVjSGJjNHZSckowZUY5VmhuTnRtLTlLRDhTQTZ5Mi1uTHFnYzVMeHJva2FteDk?oc=5\" target=\"_blank\">",
-        "ts": 1797496200.0,
-        "published_sgt": "2026-12-17 16:30 SGT",
         "score": 16.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Singapore banks suffer US$44 billion rout on AI lending fears",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWlBCOF9YMnRmQ212dnRENVE4NmxuX1ZFQjR5ZjNvS3VJR2RTT3YxU0RIZUxnbzVicUpkY0RTMVItMTdvUFNCenZod0RZMnJpWmFIay1ZSVgtdlpGN0NrYmdWNDBYS3M3SXYzaU15OEpBX2pTWWp5VktTUUpUZEpDM3JzWGhQUEpWMGVObkk3RDFGOUNjNmFFTnU5U3VVWU01eXNQcnZEZ2ZtR0Q1d3luSVFHM2F2MHlmcXZpMFVHU09fUQ?oc=5",
+        "source": "The Business Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWlBCOF9YMnRmQ212dnRENVE4NmxuX1ZFQjR5ZjNvS3VJR2RTT3YxU0RIZUxnbzVicUpkY0RTMVItMTdvUFNCenZod0RZMnJpWmFIay1ZSVgtdlpGN0NrYmdWNDBYS3M3SXYzaU15OEpBX2pTWWp5VktTUUpUZEpDM3JzWGhQUEpWMGVObkk3RDFGOUNjNmFFTnU5U3VVWU01eXNQcnZEZ2ZtR0Q1d3luSVFHM2F2MHlmcX",
+        "ts": 1797591600.0,
+        "published_sgt": "2026-12-18 19:00 SGT",
+        "score": 15.0,
         "impact": "HIGH IMPACT"
       },
       {
@@ -346,17 +344,47 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE41TllUUXJoVFBJTTVhNVA5WUdRWThJYmJOUkFRdDg3V290cmNudzd2Z3VuWE51Nzh6aVVKUnhIMXlraEE5N2p5QVlCck8zZXduYjZzX1NvWUQ0VlIzcU1NRlRXRQ?oc=5\" target=\"_blank\">DIVIDEND Announced on 2026-11-05</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Singapore Exchange (SGX",
         "ts": 1797482880.0,
         "published_sgt": "2026-12-17 12:48 SGT",
-        "score": 15.5,
+        "score": 14.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Singapore’s three data centre REITs fall amid growing doubts over AI spending",
-        "url": "https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending",
+        "title": "Inflation and your daily essentials: What got cheaper or more expensive in Singapore in 2026",
+        "url": "https://www.straitstimes.com/business/economy/inflation-and-your-daily-essentials-what-got-cheaper-or-more-expensive-in-singapore-in-2026",
         "source": "The Straits Times",
-        "summary": "<p>Keppel DC REIT fell 2.45%, while Digital Core REIT shed 1.18% and NTT DC REIT lost 0.55%.</p>",
-        "ts": 1797416700.0,
-        "published_sgt": "2026-12-16 18:25 SGT",
-        "score": 15.5,
+        "summary": "<p>From transport to groceries, check out five common items that got cheaper and five that became more expensive.</p>",
+        "ts": 1797570000.0,
+        "published_sgt": "2026-12-18 13:00 SGT",
+        "score": 13.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Singapore democratises gold investing, trading and vaulting as a trusted neutral hub",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlMtb3RSbXhZVzlHNFhBeVJUUWNUTU41MzJnTkFMb0hJTzJKaUVNLTRVaURiMnZaZDdOcWJ5WERib1gtQlVpdVYtNTJuZjFfaS11cl9SZUdGUVpqRVBRaEFpYkhiLUNIV3FEODdRRF81d24xMTFxVkxycksyYkhKRUZ3R3JWNWxhNnR2T3otMTJCR1BXTHF6Wmx3Wkdoc2xQZVJxdDBLVEw1M3IyVzNJX3RkVjVrcjUybDI0MVJB?oc=5",
+        "source": "The Edge Singapore",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlMtb3RSbXhZVzlHNFhBeVJUUWNUTU41MzJnTkFMb0hJTzJKaUVNLTRVaURiMnZaZDdOcWJ5WERib1gtQlVpdVYtNTJuZjFfaS11cl9SZUdGUVpqRVBRaEFpYkhiLUNIV3FEODdRRF81d24xMTFxVkxycksyYkhKRUZ3R3JWNWxhNnR2T3otMTJCR1BXTHF6Wmx3Wkdoc2xQZVJxdDBLVEw1M3IyVzNJX3RkVjVrcjUybD",
+        "ts": 1797569400.0,
+        "published_sgt": "2026-12-18 12:50 SGT",
+        "score": 13.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "US open to tariff relief for Singapore if it puts in place ‘certain measures’: PM Wong",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNanVpb1VBYUpPSC1EQkljSXlDNmllWFVyVkNyMnU4aUdZd3A1bmVyUU1PdjB0UWRPei1oVFpGRV9pak9FblREeUx6MXhIYlNEVzRXYWFJVzVsZWZyVVg1VGRMc3lqcEgxMnhhM0lEQXB0a0FpVmNzOVdobXJDRFJYUkpDS1A1XzcxeEdGamV2ZV85Uzd3ZjYyVzFQdlJheG1NNjhPN1VxWjZualdrVmx0YUNKUUs4ZUxfXzFsZQ?oc=5",
+        "source": "The Business Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNanVpb1VBYUpPSC1EQkljSXlDNmllWFVyVkNyMnU4aUdZd3A1bmVyUU1PdjB0UWRPei1oVFpGRV9pak9FblREeUx6MXhIYlNEVzRXYWFJVzVsZWZyVVg1VGRMc3lqcEgxMnhhM0lEQXB0a0FpVmNzOVdobXJDRFJYUkpDS1A1XzcxeEdGamV2ZV85Uzd3ZjYyVzFQdlJheG1NNjhPN1VxWjZualdrVmx0YUNKUUs4ZUxfXz",
+        "ts": 1797566400.0,
+        "published_sgt": "2026-12-18 12:00 SGT",
+        "score": 13.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Singapore Wants Me to Have a Baby. I’m Still Doing the Math",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWpQcmRlaXl2RUJlVDBBYUs1bmozbWd5VExaQTY5SWhkSG1YWFZzZzRYcjdjczIxcEtvdm9CV1Jjb2xucVg1QmMzQWJtamFLY25sNEdmSXFTZm5LdThLZ2Q5MFRMNXFfSktRUVBTanVacXJnanpwNlc2dVZiNW42dXdjS0dyNkpmNkRtYWNFby1oY3NQZmN4bDNLMXpHUEtNZlFZS2xR?oc=5",
+        "source": "Bloomberg",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWpQcmRlaXl2RUJlVDBBYUs1bmozbWd5VExaQTY5SWhkSG1YWFZzZzRYcjdjczIxcEtvdm9CV1Jjb2xucVg1QmMzQWJtamFLY25sNEdmSXFTZm5LdThLZ2Q5MFRMNXFfSktRUVBTanVacXJnanpwNlc2dVZiNW42dXdjS0dyNkpmNkRtYWNFby1oY3NQZmN4bDNLMXpHUEtNZlFZS2xR?oc=5\" target=\"_blank\">Sin",
+        "ts": 1797552000.0,
+        "published_sgt": "2026-12-18 08:00 SGT",
+        "score": 13.5,
         "impact": "HIGH IMPACT"
       },
       {
@@ -366,36 +394,6 @@
         "summary": "<p>Shares of all three Singapore banks have been in a sustained decline since November.</p>",
         "ts": 1797482040.0,
         "published_sgt": "2026-12-17 12:34 SGT",
-        "score": 15.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Singapore’s key exports growth slows to 28.3% in November despite surge in electronics shipments",
-        "url": "https://www.straitstimes.com/business/economy/singapores-key-exports-slows-to-28-3-in-november",
-        "source": "The Straits Times",
-        "summary": "<p>Overall, NODX grew 33% in the first 11 months of 2026.</p>",
-        "ts": 1797467400.0,
-        "published_sgt": "2026-12-17 08:30 SGT",
-        "score": 15.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "- Singapore Exchange (SGX)",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVlZb3lvUXVQX2puZVV2OUtqTU5fejJjMG9oREYwN1RnZHJuN0MxX0ZBamxxeElodU1FMW1TdmhYX2NodVltaFVRR2RrVkozeHh5bEZhV0J2eFN6RnJrV1ZlbUlZTE4zTXNvb0RlcnVuZVRXRHNYSWhCQngwQlN0Zk5vUDFFekxybUdpbVY2LUVOSEd5MkZiMkUybkVqMXlBRlBldGNmOEdhX0lYZFNZUnlEaw?oc=5",
-        "source": "Singapore Exchange (SGX)",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVlZb3lvUXVQX2puZVV2OUtqTU5fejJjMG9oREYwN1RnZHJuN0MxX0ZBamxxeElodU1FMW1TdmhYX2NodVltaFVRR2RrVkozeHh5bEZhV0J2eFN6RnJrV1ZlbUlZTE4zTXNvb0RlcnVuZVRXRHNYSWhCQngwQlN0Zk5vUDFFekxybUdpbVY2LUVOSEd5MkZiMkUybkVqMXlBRlBldGNmOEdhX0lYZFNZUnlEaw?oc=5\" t",
-        "ts": 1797408577.0,
-        "published_sgt": "2026-12-16 16:09 SGT",
-        "score": 14.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "JP Morgan says Singapore market correction overdone, expects STI to hit 6,000 points in 2027",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWEh4bndST2k4Rnl6NnZMOXdkSlEwenVpQ0VJN0NoLXhObzYxZGx5aHVvNG5jaEliLUtlX2lxZGxOUjNOTUJrYlNtRVA4LUs3ZmVrcGRsa2hJWnB2SGpUNV9sdU5ZdWNGUTZ0NjBac2d5X3RFanBPSG1kUzRwQm1MMG0wOTlUWVNZSTM5TzQ0TUEyVmV3X0dzQjNEaXFoeWRVbGJyVnhWQTBpSUxuRHAxME1jM0lkeThsUm1OcVBmcVctU3dWU0E?oc=5",
-        "source": "The Edge Singapore",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNWEh4bndST2k4Rnl6NnZMOXdkSlEwenVpQ0VJN0NoLXhObzYxZGx5aHVvNG5jaEliLUtlX2lxZGxOUjNOTUJrYlNtRVA4LUs3ZmVrcGRsa2hJWnB2SGpUNV9sdU5ZdWNGUTZ0NjBac2d5X3RFanBPSG1kUzRwQm1MMG0wOTlUWVNZSTM5TzQ0TUEyVmV3X0dzQjNEaXFoeWRVbGJyVnhWQTBpSUxuRHAxME1jM0lkeThsUm",
-        "ts": 1797510480.0,
-        "published_sgt": "2026-12-17 20:28 SGT",
         "score": 13.5,
         "impact": "HIGH IMPACT"
       }
@@ -404,7 +402,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 07:16 SGT"
+    "fetched_at": "2026-12-18 23:05 SGT"
   },
   "my_market": {
     "source": "yfinance (Yahoo)",
@@ -412,22 +410,22 @@
     "items": [
       {
         "label": "FBM KLCI Index",
-        "price": 1512.6800537109375,
-        "change": -9.919921875,
-        "pct_change": -0.6515120211520131,
+        "price": 1516.47998046875,
+        "change": 4.8399658203125,
+        "pct_change": 0.3201797897258053,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-16",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (^KLSE)"
       },
       {
         "label": "USD/MYR",
-        "price": 4.179999828338623,
-        "change": 0.0035996437072753906,
-        "pct_change": 0.0861901050699511,
+        "price": 4.182000160217285,
+        "change": 0.0034999847412109375,
+        "pct_change": 0.08376174690030184,
         "unit": "MYR",
         "decimals": 4,
-        "as_of": "Close: 2026-12-17",
+        "as_of": "Close: 2026-12-18",
         "tag": "yfinance (MYR=X)"
       }
     ],
@@ -435,7 +433,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 07:16 SGT"
+    "fetched_at": "2026-12-18 23:05 SGT"
   },
   "my_news": {
     "source": "10-Source MY Bank (The Edge · The Star · Bernama · Malaysian Reserve · NST · The Sun · Bursa MY · BNM · SC · DOSM)",
@@ -446,39 +444,49 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlZscFVYMkJHQ2VrYm5LcUdPbnd2d0w2UzEtY01idHVzYjRyeHlqeWJ3VWNva1dSQmlUR2RTVVkzNjJLeVR5ZWk3akEzNnhidVMxSEtmQXdFWk9aRmo5dF95VFJ3ZTJMY21KS3VzdUphR2VpNjBiMHExdl9hZy01c3UwY1B6Z1czamdURVBaOF9xd28?oc=5",
         "source": "Bursa Malaysia",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlZscFVYMkJHQ2VrYm5LcUdPbnd2d0w2UzEtY01idHVzYjRyeHlqeWJ3VWNva1dSQmlUR2RTVVkzNjJLeVR5ZWk3akEzNnhidVMxSEtmQXdFWk9aRmo5dF95VFJ3ZTJMY21KS3VzdUphR2VpNjBiMHExdl9hZy01c3UwY1B6Z1czamdURVBaOF9xd28?oc=5\" target=\"_blank\">FCPO - Bursa Malaysia</a>&nb",
-        "ts": 1797476154.0,
-        "published_sgt": "2026-12-17 10:55 SGT",
-        "score": 23.0,
+        "ts": 1797591346.0,
+        "published_sgt": "2026-12-18 18:55 SGT",
+        "score": 24.5,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "TENAGA-C4F - TENAGA-C4F: CW TENAGA NASIONAL BERHAD (CIMB) (53474F) : 公司简介",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0djNVNsMEx2T1lGdDNZeFlyM3FoZHRlazdlSnBjeGhkZFpMbG5mRUlWZ2hZVG84SlBXbUU3U0Jtc3BSSmhjZnBEX0tzUnBjQklXR190WExqMDdSaHRFelVtTEVHSmpBZWFMVGp6WWp6b2ZqM0czYUR4MkhBcjJJMDdqWHNzcUx6a0lGZXp5RzRnLTEtbW81cU9JQ3VnWnFvLWpsSjBUdlhhX2dD?oc=5",
-        "source": "Bursa Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0djNVNsMEx2T1lGdDNZeFlyM3FoZHRlazdlSnBjeGhkZFpMbG5mRUlWZ2hZVG84SlBXbUU3U0Jtc3BSSmhjZnBEX0tzUnBjQklXR190WExqMDdSaHRFelVtTEVHSmpBZWFMVGp6WWp6b2ZqM0czYUR4MkhBcjJJMDdqWHNzcUx6a0lGZXp5RzRnLTEtbW81cU9JQ3VnWnFvLWpsSjBUdlhhX2dD?oc=5\" target=\"_bl",
-        "ts": 1797474316.0,
-        "published_sgt": "2026-12-17 10:25 SGT",
-        "score": 16.0,
+        "title": "Ringgit opens higher ahead of November inflation, trade data",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDJ0R09CcFRZdTU0LXFoWEdRWk1HczJoaWhaNXJocmtkZVk3WnNyLW1fUzUxeGlNZkpCWHh6TmREZjc5VGNuMWlMeFJ0VUNPNkNJRXk2MkgtOFo1MDFENERkZ2RSNXpxR2ttNjU5X1hDVkptMU1sWm1CUnZyTU5Qb0FyYjRrZWdUeVJrM0wyY2sxeHdBVTgyenJUeUpPWklmdzRvRlU0OE91YXZBMXhpb2ZfV1hyR3otZ1M4cw?oc=5",
+        "source": "The Star",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDJ0R09CcFRZdTU0LXFoWEdRWk1HczJoaWhaNXJocmtkZVk3WnNyLW1fUzUxeGlNZkpCWHh6TmREZjc5VGNuMWlMeFJ0VUNPNkNJRXk2MkgtOFo1MDFENERkZ2RSNXpxR2ttNjU5X1hDVkptMU1sWm1CUnZyTU5Qb0FyYjRrZWdUeVJrM0wyY2sxeHdBVTgyenJUeUpPWklmdzRvRlU0OE91YXZBMXhpb2ZfV1hyR3otZ1",
+        "ts": 1797555360.0,
+        "published_sgt": "2026-12-18 08:56 SGT",
+        "score": 17.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "PETDAG-C20 - PETDAG-C20: CW PETRONAS DAGANGAN BERHAD (CIMB) (568120) : 公司简介",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTdCWUYxaTM2Z0x1eVNtS0lLeEN5SndKQXdwaEZkM0ZmZG93VnBfTVAzSmJyaG1tZi15aTA0RnM1Rkt3MU0zOUhYbkVmZE43ZEhNQXNUX3p0ZDA0c2VNaVp6Ri1QME13bUZNZVYwdThIY0tXUlRKQ3haLWZ4cWFyY2tvT1pteGpYaFFWRGc4MGZYbWJqNkNkMEF5TnRhN2FfQ2puRk5GQ09Sanpx?oc=5",
-        "source": "Bursa Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTdCWUYxaTM2Z0x1eVNtS0lLeEN5SndKQXdwaEZkM0ZmZG93VnBfTVAzSmJyaG1tZi15aTA0RnM1Rkt3MU0zOUhYbkVmZE43ZEhNQXNUX3p0ZDA0c2VNaVp6Ri1QME13bUZNZVYwdThIY0tXUlRKQ3haLWZ4cWFyY2tvT1pteGpYaFFWRGc4MGZYbWJqNkNkMEF5TnRhN2FfQ2puRk5GQ09Sanpx?oc=5\" target=\"_bl",
-        "ts": 1797472677.0,
-        "published_sgt": "2026-12-17 09:57 SGT",
-        "score": 16.0,
+        "title": "Malaysia's November trade surplus soars nearly sevenfold to RM42bil",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTG5tR1FzY25QUVQwVFdZaVpSaVdOZlNOa29zdHhpV2ZSb3V2RWU5WV9INnBtUHEtbWdqdU1kNWl3TkFOUWg3TVctTUVQaG84Q3lzdm56SGg0dVZGMGpEM3B0M3lTeEZUQ1RNVVhUWnVBQlZrX0VzN0tNRnRqMGVHekxkZWFBVFMzYXJoNlRDSnlndEVtZWNTQW13YVZSMXR4ai14ZmFXZlM1cHMzZjVkTThnYWJpYlowZ1BZ0gHAAUFVX3lxTFBDTlQ4NVhKM0ZtVTZXMjFHRnIyYTBVRGZyS3JoVWozU0hoRHRMOE1TWDU3TlAzVW1sd0d6Z1FZRnp5bkxiRi0wWTVHdm8zSVBVRXQtYzNTTi13elJENXBpSFRtRVdRQmduQzVlc05va0gweWItYzRJajFJUnRxSkRvd05NZmtwY01FT1BBeExBeVNMSXIycGVXOERrYlhyc1lveGVYd292VmJBNy1lX1BKbWM2QlQ0SUVJclNPVFFSNA?oc=5",
+        "source": "NST Online",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTG5tR1FzY25QUVQwVFdZaVpSaVdOZlNOa29zdHhpV2ZSb3V2RWU5WV9INnBtUHEtbWdqdU1kNWl3TkFOUWg3TVctTUVQaG84Q3lzdm56SGg0dVZGMGpEM3B0M3lTeEZUQ1RNVVhUWnVBQlZrX0VzN0tNRnRqMGVHekxkZWFBVFMzYXJoNlRDSnlndEVtZWNTQW13YVZSMXR4ai14ZmFXZlM1cHMzZjVkTThnYWJpYlowZ1",
+        "ts": 1797566486.0,
+        "published_sgt": "2026-12-18 12:01 SGT",
+        "score": 13.5,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "JPG-C3 - JPG-C3: CW JOHOR PLANTATIONS GROUP BERHAD (CITICS) (5323C3) : 公司简介",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlhINXFyY1lnTVczRHE0aTRnVkVpZkhTWlRRdkFINVYtVHpzUXUzWjVBdkZtblMtdVpET3lTdHFHelZBNU15bDRkdjZGMDk1SFRqMGNRWmFSQ2xDTU05VTh4YkJwTmF6Nk1Ed3NENWdCYjVsSzdyYzNJd2pONGZpanlTR1FpUUlVcmJYb3lHVEEzZWdoMHpZUTN2NFI1ME1rVzk1QXY1S2ZDWWhl?oc=5",
+        "title": "Malaysia's November inflation steady despite rising electricity costs",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDA2Nnk5UWRNaWdJbm45cmIyNHdUSVRPNGhWcHhLSEFWWHBlVG5iY01MWFlVeXhLcUhRN0hjc0J0YVBHRW90bFF6VWpXREE5ekNhMWpjcHVWY0trU1lKYnFkWURkOXJ3dFRMZE9TMmVkSFJpZWhVVDRPQW5XRFI5WERtWlduNlZBZ2xSd0xjdHhvelYtd0tiRVQ1cnRpMDdYWHF6RDdzTUtFZ3hvM1VtaFI4MmZHZldDQWfSAb8BQVVfeXFMUG5xS01JWHk1a0JDQVdMdzI5c3VaTGx0WEdKWUxaUmxsY19NZFMweG1RMndQUF9xczlPZEp2aUJ1TFdYaWRZV2xaV21YVjdjQTJlQ0ZnQU83cDBkMHpvS1NYVE5uYUJVelFtT29jZS10eGc2TFlJSFpmWFMzeWFEMXNEMEJfTzNvLU1fMjF5WDZqOVFyR19rOU9PNmU1U1RENE9ybFFZRlduOUV5TFJzMnhGSkVjNExUWXJ6TTlYTkE?oc=5",
+        "source": "NST Online",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxONDA2Nnk5UWRNaWdJbm45cmIyNHdUSVRPNGhWcHhLSEFWWHBlVG5iY01MWFlVeXhLcUhRN0hjc0J0YVBHRW90bFF6VWpXREE5ekNhMWpjcHVWY0trU1lKYnFkWURkOXJ3dFRMZE9TMmVkSFJpZWhVVDRPQW5XRFI5WERtWlduNlZBZ2xSd0xjdHhvelYtd0tiRVQ1cnRpMDdYWHF6RDdzTUtFZ3hvM1VtaFI4MmZHZldDQW",
+        "ts": 1797566473.0,
+        "published_sgt": "2026-12-18 12:01 SGT",
+        "score": 13.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "CAMADIV - CHINAAMC ASIA HIGH DIVIDEND ETF (0841EA) : 公司简介",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1FiaERiT29HTWU5NUkzTVVwbk40Yzc3NVdtQ3h0VlNVSWNEVW1iUU5BYlBsdnJyMTN6UzdRWFk2LXdZRUFqdldYUHM5Z0xrLTBFSEpmNEFDQTlueTZ5bG9xSWp4cThUX29PRmpzNS1LYkFJLURkbDJ0UUZ3cEU0b2ZzYTlkYXpiTVJTT2tJRUpTbXpDUlNJakJoMGQzSVVORXVndHBTZU5nZW5x?oc=5",
         "source": "Bursa Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlhINXFyY1lnTVczRHE0aTRnVkVpZkhTWlRRdkFINVYtVHpzUXUzWjVBdkZtblMtdVpET3lTdHFHelZBNU15bDRkdjZGMDk1SFRqMGNRWmFSQ2xDTU05VTh4YkJwTmF6Nk1Ed3NENWdCYjVsSzdyYzNJd2pONGZpanlTR1FpUUlVcmJYb3lHVEEzZWdoMHpZUTN2NFI1ME1rVzk1QXY1S2ZDWWhl?oc=5\" target=\"_bl",
-        "ts": 1797428009.0,
-        "published_sgt": "2026-12-16 21:33 SGT",
-        "score": 14.5,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1FiaERiT29HTWU5NUkzTVVwbk40Yzc3NVdtQ3h0VlNVSWNEVW1iUU5BYlBsdnJyMTN6UzdRWFk2LXdZRUFqdldYUHM5Z0xrLTBFSEpmNEFDQTlueTZ5bG9xSWp4cThUX29PRmpzNS1LYkFJLURkbDJ0UUZ3cEU0b2ZzYTlkYXpiTVJTT2tJRUpTbXpDUlNJakJoMGQzSVVORXVndHBTZU5nZW5x?oc=5\" target=\"_bl",
+        "ts": 1797528345.0,
+        "published_sgt": "2026-12-18 01:25 SGT",
+        "score": 12.5,
         "impact": "HIGH IMPACT"
       },
       {
@@ -488,56 +496,46 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Wd3NuTC1zS3VEcFBqWFl6VnMtNlBmMmRzYlhNVUtFN3ZPbXh2aVlRU1dqSVpyR09aTjNmV1JCZzNPZWRJUjZPX0I5TzZwWVRG?oc=5\" target=\"_blank\">Nestle Malaysia to sell ice cream business for RM1.8 bil, special dividend incoming</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
         "ts": 1797485665.0,
         "published_sgt": "2026-12-17 13:34 SGT",
-        "score": 13.5,
+        "score": 12.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Near-term pressure likely on ringgit",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ3UwZEZIbGd1S3NWQnlxaW9ZNXg4VXg1eEdxd1hUcVVVUlVoQzJqWGpEdEl5bjBvbjViWlRUVTdxVW9JdnBqUWJ6Q1ZtdjVuMWNoQzUtMFFyRU1yQUoyakVpMXZDejRrS0J0c0MyMW1UakVqdTI3cEEyaUpHZmtsU1doUWVvcEFBMXlyWldNX2Rual9oUHpmVUN0Zy16dw?oc=5",
-        "source": "The Star",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPQ3UwZEZIbGd1S3NWQnlxaW9ZNXg4VXg1eEdxd1hUcVVVUlVoQzJqWGpEdEl5bjBvbjViWlRUVTdxVW9JdnBqUWJ6Q1ZtdjVuMWNoQzUtMFFyRU1yQUoyakVpMXZDejRrS0J0c0MyMW1UakVqdTI3cEEyaUpHZmtsU1doUWVvcEFBMXlyWldNX2Rual9oUHpmVUN0Zy16dw?oc=5\" target=\"_blank\">Near-term pre",
-        "ts": 1797545186.0,
-        "published_sgt": "2026-12-18 06:06 SGT",
+        "title": "Standard Chartered names Chu Kheng Sin new Malaysia CEO",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEt0SzVFRE1QXzBFS1FleDdoaUtKY29tbWIyaGhncGdCZ0YyOVRfWDJHeUdLaFhzbFo2XzJrSmRBYU1mdlBPUXYwMmVyaWhGZGdsSHBUbWhEdzFiOTNtdG1OUXA2UXpKQkdERVVHSUNBYUdvbTgyekxiU0Vqb2RKbXEwSUpZTkRsU19YRVN3R21SLUI3SWM0OUo2VVlNS3dqTEdNamVFR3g1bTJ1Mk83NEJTQdIBuAFBVV95cUxPLUEwcFRqRzFsZ19zMmc4NnlmcW4tSTUzVWk3am1naW5iQnhCN2xlc0l5aUdQMzJOYWtybEg2MGRqN3FvamtsdS1WV2xfS0JuSVlfNml0bHVCUGhsUnVZM2taX0xiQXRwcE1fTndiNjdsSGZzTWtXazhhTWVXNXg1NHRVaDBLOGpvTUwxRUxaTlo5bkJRbEE4cThqYlJKNHBJcWtIdmxrdzJySEpoSUpYYVo4VVZTY3VR?oc=5",
+        "source": "NST Online",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEt0SzVFRE1QXzBFS1FleDdoaUtKY29tbWIyaGhncGdCZ0YyOVRfWDJHeUdLaFhzbFo2XzJrSmRBYU1mdlBPUXYwMmVyaWhGZGdsSHBUbWhEdzFiOTNtdG1OUXA2UXpKQkdERVVHSUNBYUdvbTgyekxiU0Vqb2RKbXEwSUpZTkRsU19YRVN3R21SLUI3SWM0OUo2VVlNS3dqTEdNamVFR3g1bTJ1Mk83NEJTQdIBuAFBVV",
+        "ts": 1797580517.0,
+        "published_sgt": "2026-12-18 15:55 SGT",
         "score": 11.5,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Malaysia's GDP growth to moderate to 4.7pct in 2027: HLIB",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakhUSVdhVm12VjVXXzdlRVg4OUhycUU1MHU2VXB3Sl9YNlpTbWMtcV9NYXNnRktTRlAxd3JaOVR0Tk4zSDBKRHNUUzdNZWV2eWdvZkFOX2w0dFBzcjNnbWRwVEhXcl90cldiT2Ffby1sN3F6aFdPVDE0d3ZoT0ZrbGxkeUxkalRQSl9YenQ3b0dkdGlsWm5wZ243N2pHSnplVm1J0gGoAUFVX3lxTE9ieE05MTRpMHljZms3Z01uUnB3QWFaSUFwYWFQMkt5YkVJSmdsZlFyUTNuSEhsN0VwTEhxeUJfclRKMDV5eEVTMEtZWmVNSDM0OHlvTXlEcjNnUFZUNnNUMmJpMjVRNTFna0dpVzJWYm9PRHJmb0k4YzRzTTB2QUp2VFB6dlNJSm42ejlUWjJ3WldfanRVOUljUjNWR0MtZnEtcjN5SXdNUw?oc=5",
+        "title": "Yu Qi's love affair with Malaysia Open put on hold",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmVibVZOQXJvLXNiSzJhOGlvSHBMUjhSclBLN0QxbUtWc2J2enhwZ3ZIbklwZkkzandweVhORE5fbHBLQjF0SzcxUThGWFlpNVEtS2hUX1Q5dTJxQ0YwX2FER0J6bGp1aWlWZU5FY01xcDNkNWNoeHhRYXRtaDlOVm1MVWhSUFA0R1FicGRxTjBFZ2N2Y3Q1ZmctZ0lnUdIBowFBVV95cUxNeUo0aDNsNi1mTUs5XzZsZVV5a2pvRVgzSG9JT1F1M05BVXFsYVlwcjVybWgtZWtPakNUSlRFVWFyTENaSlN3bWQwYmN2UTljX1UyRnNvX1RZSDg2SnF2bXE1ZHVlR1p6aWFQUWNwX1VSb1ZzMHhTVUtCVnItUGo5OXBHMFNvd0NQVmc3b3B6X0V0Z25lc2JrVUxQOE92OHdiWmQ0?oc=5",
         "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOakhUSVdhVm12VjVXXzdlRVg4OUhycUU1MHU2VXB3Sl9YNlpTbWMtcV9NYXNnRktTRlAxd3JaOVR0Tk4zSDBKRHNUUzdNZWV2eWdvZkFOX2w0dFBzcjNnbWRwVEhXcl90cldiT2Ffby1sN3F6aFdPVDE0d3ZoT0ZrbGxkeUxkalRQSl9YenQ3b0dkdGlsWm5wZ243N2pHSnplVm1J0gGoAUFVX3lxTE9ieE05MTRpMHljZm",
-        "ts": 1797300756.0,
-        "published_sgt": "2026-12-15 10:12 SGT",
-        "score": 11.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "MAHSING-C99 - MAHSING-C99: CW MAH SING GROUP BERHAD (CLSA) (858399) : 公司简介",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMV9OYk5JTEFTRGxuWWVYaXdMOWJod2JOMk9aa0pxakg3Ym9vZU1vQ25HYWtoOUhRMGNXX0cyMmpKY2t2dnc2cWx5TDBBdmswbXlibDhkMVFmclpidXZVVS0wV1NVdmpYNWd4OVF5bmRiQWo2VTF3Z3dWN1RBMzBaallOZjBMVm9MM2ROYXhPN1FBTkNpM2oyYkl1aVlodDdFRTN3MlI3cG1xSExT?oc=5",
-        "source": "Bursa Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMV9OYk5JTEFTRGxuWWVYaXdMOWJod2JOMk9aa0pxakg3Ym9vZU1vQ25HYWtoOUhRMGNXX0cyMmpKY2t2dnc2cWx5TDBBdmswbXlibDhkMVFmclpidXZVVS0wV1NVdmpYNWd4OVF5bmRiQWo2VTF3Z3dWN1RBMzBaallOZjBMVm9MM2ROYXhPN1FBTkNpM2oyYkl1aVlodDdFRTN3MlI3cG1xSExT?oc=5\" target=\"_bl",
-        "ts": 1797528854.0,
-        "published_sgt": "2026-12-18 01:34 SGT",
-        "score": 10.5,
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPQmVibVZOQXJvLXNiSzJhOGlvSHBMUjhSclBLN0QxbUtWc2J2enhwZ3ZIbklwZkkzandweVhORE5fbHBLQjF0SzcxUThGWFlpNVEtS2hUX1Q5dTJxQ0YwX2FER0J6bGp1aWlWZU5FY01xcDNkNWNoeHhRYXRtaDlOVm1MVWhSUFA0R1FicGRxTjBFZ2N2Y3Q1ZmctZ0lnUdIBowFBVV95cUxNeUo0aDNsNi1mTUs5XzZsZV",
+        "ts": 1797575916.0,
+        "published_sgt": "2026-12-18 14:38 SGT",
+        "score": 10.0,
         "impact": "KEY MOVE"
       },
       {
-        "title": "HSI-CWWM - HSI-CWWM: CW HANG SENG INDEX (KIBB) (0652WM) : 公司简介",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQkl0aHQ3LTJodER1NlAyU1ZzSGVZZlVvTnIzQlJsRGpyRy1Zd01HRWtDT1VXcjdjUmNnQ1dsZlRJNkI0UTNRazlsQ3RfX1Z2NDViQ3h6NFFfYWl0MEtzR0ZIS2xENks2T0VhTkVNbGpuRzJWeDBPYnhCT29tWm9BNEFBNDJxLU5LTkRva2h5eHdTWndRSkFibXpBZ2NCLXczbHRjNEJnY3R6MUhu?oc=5",
-        "source": "Bursa Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOQkl0aHQ3LTJodER1NlAyU1ZzSGVZZlVvTnIzQlJsRGpyRy1Zd01HRWtDT1VXcjdjUmNnQ1dsZlRJNkI0UTNRazlsQ3RfX1Z2NDViQ3h6NFFfYWl0MEtzR0ZIS2xENks2T0VhTkVNbGpuRzJWeDBPYnhCT29tWm9BNEFBNDJxLU5LTkRva2h5eHdTWndRSkFibXpBZ2NCLXczbHRjNEJnY3R6MUhu?oc=5\" target=\"_bl",
-        "ts": 1797526721.0,
-        "published_sgt": "2026-12-18 00:58 SGT",
-        "score": 10.5,
+        "title": "Malaysia's vehicle sales fall 6pct in November amid revised import rules",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUlwQWFUMEhoaFRrYkUwQVhzZUs4MXljTTRRVHY2dGdMalh1M1N1TVFBbzhsN0xJMlpqX243Y2c2MmR2N3Z1cWJSRFpLZDd6c1V5TkYzNXNqU2VpcGlMQ01SazcycVU5eDNiZDViWUtOb19ScGRNZVIwSGZmRGRyQm1FLUlHWlJlRTI5a3hqRUtzU3VzNzBDVk93X3JhU09NQ2ktRVpMN1lGX1pDQlFlWnAwR3VGM3ZDbDVWX9IBwgFBVV95cUxNV2tfbXdIXzk5QUp2dmQ0OEZkZjZkWENJSjZ4RzAzalhJaU1JY3dxYS1TZTlGeGs5QXBNWXgzd3Q5eXR4VTdqRWZ2WlRudmhPVHA2dVk0SmlEeUstQVhqd1RtYkE3RU9JOUpXbDh3M0NERXV4TDQyQ0R6ZTB5QWNabUstNHVEdDE1ZndsTTlPcWNIeW9mTkhlTmdONmxqUXFTaWJVbnJPN01jOHhXNzlWSThtcXVENXl4ak9hSDFfVlo3Zw?oc=5",
+        "source": "NST Online",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUlwQWFUMEhoaFRrYkUwQVhzZUs4MXljTTRRVHY2dGdMalh1M1N1TVFBbzhsN0xJMlpqX243Y2c2MmR2N3Z1cWJSRFpLZDd6c1V5TkYzNXNqU2VpcGlMQ01SazcycVU5eDNiZDViWUtOb19ScGRNZVIwSGZmRGRyQm1FLUlHWlJlRTI5a3hqRUtzU3VzNzBDVk93X3JhU09NQ2ktRVpMN1lGX1pDQlFlWnAwR3VGM3ZDbD",
+        "ts": 1797574578.0,
+        "published_sgt": "2026-12-18 14:16 SGT",
+        "score": 10.0,
         "impact": "KEY MOVE"
       },
       {
-        "title": "Yinson takeover offer trimmed to RM2.49 after one sen dividend",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGlSYndvcWxfNzh1UjVDQTVsNFlaU2drWlBXTjdsNGpGMHVlSHRVYzBjTHU3Tm5HZHdYSXlmV05lNGR5dHJpbGEySWxLSjBaOGVybjBPNS1rM0owajVjRy1McFI4c1ppYUQzdC1LS1MwR25GVW8xOVp1NUZQQkRVU09GLUE4NkIteGc5SUw5dXQ2bXFxRldxbEN1TE53bnFkb2lWcWsyWk9TLXJYWE93S1FSckJLaDDSAbwBQVVfeXFMT2plYlZKRVp1cjNRV1prVkY0cmZoM3ZkRGROV3d2Vi1mOWNsZlRrbVN1QnNrQ3hkcENDbzlVZW4yck9faUlzMFRVOF9iQkNGcWdYZy1YSUJMU2hncmdoMHd2ZHhwZ3I3OWRhUTV5MXhZUUJoZTVvQlMzRC13SC1WM0ZaMktvNjVtNlBmbXJ5SThUZmVkQjE1VnBrUkdaRl92dGZhNXJDaFBoYTg2SmJPdkZDMG1TSmVxNVc2SVg?oc=5",
+        "title": "GE Aerospace Foundation to invest US$1mil in Malaysia's aerospace workforce training",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUzB6eGh5R29MLVZNYXNVZ3ZFdm0tekw3UG5HSXloRnNIUlFqZGNHS1QxYnlSQ09qR001RVNyVGwyalo0cHZqNGxvUjZzRTJ0cVVaRWE3NGVEa1FoelZZaVVkVjA5dlhoYUt3U1VwUk1MaTZ2RTdUOVZ5cDl0ZUVTQmxIeTVTU2Q0QTlfMzMyQW1IS3d6OWRjUWotLWc2bDhHUDZudUk0Z1VwZ3hpUXhIWV9vZkFIZ9IBuwFBVV95cUxOT3k2T0J0WVdsRlFLdV9tN2IwVFdmdGlabTUxUWdHQjM3VHo1Z1Fib3dka1dLSkxpNzd3Ym9SUmV1NVA3SGVVLWNxWG1BRUxhX1dqNlE2V0tyNEJOOG9UUGo1eTctN2RVY2pMVlZhU285TFJhMFRvZE9RZEdtWkpQSmNlUi1TTEZUbkRRRWdzWW51YS1kSEUyTDhzN3JuOF9VTjh3djl4YlVxSkVoMkw2MnB0bENmVm5jenUw?oc=5",
         "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGlSYndvcWxfNzh1UjVDQTVsNFlaU2drWlBXTjdsNGpGMHVlSHRVYzBjTHU3Tm5HZHdYSXlmV05lNGR5dHJpbGEySWxLSjBaOGVybjBPNS1rM0owajVjRy1McFI4c1ppYUQzdC1LS1MwR25GVW8xOVp1NUZQQkRVU09GLUE4NkIteGc5SUw5dXQ2bXFxRldxbEN1TE53bnFkb2lWcWsyWk9TLXJYWE93S1FSckJLaDDSAb",
-        "ts": 1797510369.0,
-        "published_sgt": "2026-12-17 20:26 SGT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNUzB6eGh5R29MLVZNYXNVZ3ZFdm0tekw3UG5HSXloRnNIUlFqZGNHS1QxYnlSQ09qR001RVNyVGwyalo0cHZqNGxvUjZzRTJ0cVVaRWE3NGVEa1FoelZZaVVkVjA5dlhoYUt3U1VwUk1MaTZ2RTdUOVZ5cDl0ZUVTQmxIeTVTU2Q0QTlfMzMyQW1IS3d6OWRjUWotLWc2bDhHUDZudUk0Z1VwZ3hpUXhIWV9vZkFIZ9IBuw",
+        "ts": 1797566184.0,
+        "published_sgt": "2026-12-18 11:56 SGT",
         "score": 10.0,
         "impact": "KEY MOVE"
       }
@@ -546,6 +544,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 07:16 SGT"
+    "fetched_at": "2026-12-18 23:05 SGT"
   }
 }
