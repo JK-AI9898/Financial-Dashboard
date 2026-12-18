@@ -480,6 +480,16 @@
         "impact": "HIGH IMPACT"
       },
       {
+        "title": "YTL-C3K - YTL-C3K: CW YTL CORPORATION BERHAD (CIMB) (46773K) : 公司简介",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmo2aVhUcGE1QkZ0NFVrZlNRSXVPY2l4cFZRSkpCaVR0YU1CejVDN3Q4YXgxNy11Q3B3RW85X0gteEpTUmEyOWJTZDV4Q2JWR2pVMWxiRjNIMUlVYXRkUXRPbGpxdXVraWdPTU5sSXBzbTVUYVdIMEVMS3ZFWFJIdjQwM0FCQkt6VnhaNjNLU2pJd1g5STJDSy1nb0pYbnYtVllreW5faWota3hO?oc=5",
+        "source": "Bursa Malaysia",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmo2aVhUcGE1QkZ0NFVrZlNRSXVPY2l4cFZRSkpCaVR0YU1CejVDN3Q4YXgxNy11Q3B3RW85X0gteEpTUmEyOWJTZDV4Q2JWR2pVMWxiRjNIMUlVYXRkUXRPbGpxdXVraWdPTU5sSXBzbTVUYVdIMEVMS3ZFWFJIdjQwM0FCQkt6VnhaNjNLU2pJd1g5STJDSy1nb0pYbnYtVllreW5faWota3hO?oc=5\" target=\"_bl",
+        "ts": 1797537674.0,
+        "published_sgt": "2026-12-18 04:01 SGT",
+        "score": 12.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
         "title": "CAMADIV - CHINAAMC ASIA HIGH DIVIDEND ETF (0841EA) : 公司简介",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1FiaERiT29HTWU5NUkzTVVwbk40Yzc3NVdtQ3h0VlNVSWNEVW1iUU5BYlBsdnJyMTN6UzdRWFk2LXdZRUFqdldYUHM5Z0xrLTBFSEpmNEFDQTlueTZ5bG9xSWp4cThUX29PRmpzNS1LYkFJLURkbDJ0UUZ3cEU0b2ZzYTlkYXpiTVJTT2tJRUpTbXpDUlNJakJoMGQzSVVORXVndHBTZU5nZW5x?oc=5",
         "source": "Bursa Malaysia",
@@ -528,22 +538,12 @@
         "published_sgt": "2026-12-18 14:38 SGT",
         "score": 10.0,
         "impact": "KEY MOVE"
-      },
-      {
-        "title": "Malaysia's vehicle sales fall 6pct in November amid revised import rules",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUlwQWFUMEhoaFRrYkUwQVhzZUs4MXljTTRRVHY2dGdMalh1M1N1TVFBbzhsN0xJMlpqX243Y2c2MmR2N3Z1cWJSRFpLZDd6c1V5TkYzNXNqU2VpcGlMQ01SazcycVU5eDNiZDViWUtOb19ScGRNZVIwSGZmRGRyQm1FLUlHWlJlRTI5a3hqRUtzU3VzNzBDVk93X3JhU09NQ2ktRVpMN1lGX1pDQlFlWnAwR3VGM3ZDbDVWX9IBwgFBVV95cUxNV2tfbXdIXzk5QUp2dmQ0OEZkZjZkWENJSjZ4RzAzalhJaU1JY3dxYS1TZTlGeGs5QXBNWXgzd3Q5eXR4VTdqRWZ2WlRudmhPVHA2dVk0SmlEeUstQVhqd1RtYkE3RU9JOUpXbDh3M0NERXV4TDQyQ0R6ZTB5QWNabUstNHVEdDE1ZndsTTlPcWNIeW9mTkhlTmdONmxqUXFTaWJVbnJPN01jOHhXNzlWSThtcXVENXl4ak9hSDFfVlo3Zw?oc=5",
-        "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUlwQWFUMEhoaFRrYkUwQVhzZUs4MXljTTRRVHY2dGdMalh1M1N1TVFBbzhsN0xJMlpqX243Y2c2MmR2N3Z1cWJSRFpLZDd6c1V5TkYzNXNqU2VpcGlMQ01SazcycVU5eDNiZDViWUtOb19ScGRNZVIwSGZmRGRyQm1FLUlHWlJlRTI5a3hqRUtzU3VzNzBDVk93X3JhU09NQ2ktRVpMN1lGX1pDQlFlWnAwR3VGM3ZDbD",
-        "ts": 1797574578.0,
-        "published_sgt": "2026-12-18 14:16 SGT",
-        "score": 10.0,
-        "impact": "KEY MOVE"
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:24 SGT"
+    "fetched_at": "2026-12-18 23:27 SGT"
   }
 }
