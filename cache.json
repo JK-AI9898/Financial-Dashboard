@@ -6,9 +6,9 @@
       {
         "key": "sp500",
         "label": "S&P 500",
-        "price": 7240.9599609375,
-        "change": 44.35986328125,
-        "pct_change": 0.6164002817899648,
+        "price": 7252.5,
+        "change": 55.89990234375,
+        "pct_change": 0.7767543226690501,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -19,9 +19,9 @@
       {
         "key": "nasdaq",
         "label": "Nasdaq Composite",
-        "price": 24557.943359375,
-        "change": 137.763671875,
-        "pct_change": 0.5641386494200014,
+        "price": 24590.61328125,
+        "change": 170.43359375,
+        "pct_change": 0.6979211288819474,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -32,9 +32,9 @@
       {
         "key": "dji",
         "label": "Dow Jones (DJI)",
-        "price": 49420.859375,
-        "change": 447.0703125,
-        "pct_change": 0.9128767062100341,
+        "price": 49477.2890625,
+        "change": 503.5,
+        "pct_change": 1.0281009691887162,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -45,9 +45,9 @@
       {
         "key": "gold",
         "label": "Gold (XAU/USD)",
-        "price": 3652.699951171875,
-        "change": -81.900146484375,
-        "pct_change": -2.1930098094244057,
+        "price": 3653.60009765625,
+        "change": -81.0,
+        "pct_change": -2.1689069212747505,
         "unit": "USD/oz",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -58,9 +58,9 @@
       {
         "key": "dxy",
         "label": "DXY Index",
-        "price": 106.36100006103516,
-        "change": 0.31099700927734375,
-        "pct_change": 0.2932550686731818,
+        "price": 106.41400146484375,
+        "change": 0.3639984130859375,
+        "pct_change": 0.3432328171723745,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -71,9 +71,9 @@
       {
         "key": "vix",
         "label": "VIX Volatility",
-        "price": 19.360000610351562,
-        "change": -1.019998550415039,
-        "pct_change": -5.0048998646606,
+        "price": 18.950000762939453,
+        "change": -1.4299983978271484,
+        "pct_change": -7.016675450016842,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -84,9 +84,9 @@
       {
         "key": "cocoa",
         "label": "Cocoa Price",
-        "price": 5568.0,
-        "change": 170.0,
-        "pct_change": 3.1493145609484996,
+        "price": 5552.0,
+        "change": 154.0,
+        "pct_change": 2.852908484623935,
         "unit": "USD/MT",
         "decimals": 0,
         "as_of": "Close: 2026-12-18",
@@ -111,9 +111,9 @@
       {
         "key": "wti",
         "label": "WTI Crude Oil",
-        "price": 81.16999816894531,
-        "change": -0.34000396728515625,
-        "pct_change": -0.4171315892212786,
+        "price": 81.41999816894531,
+        "change": -0.09000396728515625,
+        "pct_change": -0.11042076423299502,
         "unit": "USD/bbl",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -124,9 +124,9 @@
       {
         "key": "us10y",
         "label": "US 10Y Bond Yield",
-        "price": 4.9830002784729,
-        "change": 0.012000083923339844,
-        "pct_change": 0.2414017995110381,
+        "price": 4.986999988555908,
+        "change": 0.015999794006347656,
+        "pct_change": 0.3218626710956597,
         "unit": "%",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -139,7 +139,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:24 SGT"
+    "fetched_at": "2026-12-18 23:40 SGT"
   },
   "us_news": {
     "source": "10-Source US Bank (Reuters · Bloomberg · WSJ · CNBC · FT · MarketWatch · Barron's · Yahoo · Morningstar · Economist)",
@@ -199,7 +199,7 @@
         "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
         "url": "https://247wallst.com/investing/2026/12/18/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-11/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "summary": "The biggest quarter in its history wasn't enough for Micron Technology (NASDAQ:MU), and the stock still fell about 8% to roughly $788 in early trading. That drop is holding back the S&amp;P 500, which slipped about 0.3% soon after the opening bell as technology lagged every other sector. For anyone ",
+        "summary": "Micron posted the biggest quarter in its history, and the stock still tumbled. Behind the sell-off sits a pattern that has hit the chipmaker after every recent beat, plus a triple witching close that could amplify the damage.",
         "ts": 1797606487.0,
         "published_sgt": "2026-12-18 23:08 SGT",
         "score": 18.5,
@@ -250,7 +250,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:24 SGT"
+    "fetched_at": "2026-12-18 23:40 SGT"
   },
   "sg_market": {
     "source": "yfinance (Yahoo)",
@@ -268,9 +268,9 @@
       },
       {
         "label": "SGD/USD",
-        "price": 0.767406702041626,
-        "change": 0.00044733285903930664,
-        "pct_change": 0.058325496370957304,
+        "price": 0.7672595381736755,
+        "change": 0.0003001689910888672,
+        "pct_change": 0.039137534939925514,
         "unit": "USD",
         "decimals": 4,
         "as_of": "Close: 2026-12-18",
@@ -278,9 +278,9 @@
       },
       {
         "label": "SGD/MYR",
-        "price": 3.2114999294281006,
-        "change": 0.005899906158447266,
-        "pct_change": 0.18404997865047024,
+        "price": 3.2111001014709473,
+        "change": 0.005500078201293945,
+        "pct_change": 0.17157718247343803,
         "unit": "MYR",
         "decimals": 4,
         "as_of": "Close: 2026-12-18",
@@ -291,7 +291,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:32 SGT"
+    "fetched_at": "2026-12-18 23:40 SGT"
   },
   "sg_news": {
     "source": "10-Source SG Bank (Business Times · Edge SG · CNA · Straits Times · SGX · DealStreetAsia · Money FM · Nikkei · Bloomberg · Reuters)",
@@ -309,11 +309,11 @@
       },
       {
         "title": "Straits Times Index (STI)",
-        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQMlhZQkxSS043cFM2OF9mOEhRcEJ0UlZNY0ZhQzRWRy1YMGJzbnZEbTFVTTJ3SDlXZ0E5WTVJQXV1a0tfWHFaYmI2NWdhcS1pYm9UZ3NrU0ZjUFZnaHAtV1FpV1B4WkdKa1ZGaE9ockxDN1RkNDZ0eHh3YlBIVmstMGRJeVlnM1lmTHpDdTMtYVhiQ0lNbHFfYTRMZTBNbG1tY01qdFJrcFUtcHFhcHgzc2cybHFGTXY1bGFwQU5SRXJQQ21XNFlyN2NrMnVJLTQ1d1V3cUJsbTJLRm9GMzZlT3M5MFRFZlVFYkh6c2psZGtnMks1UHprTWRYdmhrZjJhRkU2bGN6SWM0X2U2VXBzT3N4OVpfalR5YzU3QldhSG00TVQwZTBmX2FuT2p6dzVSTkRQOWl2anFxWVU1NzE0dE5Rb2RIVXp6NWdReWtRRjJOQ205TlFpbXdyUExFc0hwcng5a3VnMk02bXVLb0hjNndOVUhfMUU?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbWdwS2tFU1VrQlRCMFp6U0dDSmJlT19xWDRmMENhMGJUZmI2ak5CRVVUczZRQlU3TFVzYXZKUDlpOGZiMkRjb2dfM3NlNXlMTE8xTzFNSG83VFBIZTFVdzllX3otd1QtOU1heXhSa0w1NklpV2VsQnFtQ3VzTnBqa2JtQVNjUGx0b3BPZHdJNXV4Sk1OUGRReTlNaVYzQk4tdTc3X01nNmxXc0ZhZ0V1VWRpSU1aNnNFb21NOXlGT0gwYXBzcXRlSmNRaDU0UTAtXzNyY1ozV29xWFBPdzJybzJVenAzdWJZa1RCaHB3RVFyamlHNEp4UGtkYVEwb0VOTFQxaHdIUUlKcFhlUGVFb25UQnBGMG81NzRNNURCTmhLaWtEZVROQW0tZkc?oc=5",
         "source": "Singapore Exchange (SGX)",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wJBVV95cUxQMlhZQkxSS043cFM2OF9mOEhRcEJ0UlZNY0ZhQzRWRy1YMGJzbnZEbTFVTTJ3SDlXZ0E5WTVJQXV1a0tfWHFaYmI2NWdhcS1pYm9UZ3NrU0ZjUFZnaHAtV1FpV1B4WkdKa1ZGaE9ockxDN1RkNDZ0eHh3YlBIVmstMGRJeVlnM1lmTHpDdTMtYVhiQ0lNbHFfYTRMZTBNbG1tY01qdFJrcFUtcHFhcHgzc2cybHFGTXY1bG",
-        "ts": 1797552818.0,
-        "published_sgt": "2026-12-18 08:13 SGT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAJBVV95cUxNbWdwS2tFU1VrQlRCMFp6U0dDSmJlT19xWDRmMENhMGJUZmI2ak5CRVVUczZRQlU3TFVzYXZKUDlpOGZiMkRjb2dfM3NlNXlMTE8xTzFNSG83VFBIZTFVdzllX3otd1QtOU1heXhSa0w1NklpV2VsQnFtQ3VzTnBqa2JtQVNjUGx0b3BPZHdJNXV4Sk1OUGRReTlNaVYzQk4tdTc3X01nNmxXc0ZhZ0V1VWRpSU1aNnNFb2",
+        "ts": 1797567161.0,
+        "published_sgt": "2026-12-18 12:12 SGT",
         "score": 16.0,
         "impact": "HIGH IMPACT"
       },
@@ -402,7 +402,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:24 SGT"
+    "fetched_at": "2026-12-18 23:40 SGT"
   },
   "my_market": {
     "source": "yfinance (Yahoo)",
@@ -433,7 +433,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:24 SGT"
+    "fetched_at": "2026-12-18 23:40 SGT"
   },
   "my_news": {
     "source": "10-Source MY Bank (The Edge · The Star · Bernama · Malaysian Reserve · NST · The Sun · Bursa MY · BNM · SC · DOSM)",
@@ -477,16 +477,6 @@
         "ts": 1797566473.0,
         "published_sgt": "2026-12-18 12:01 SGT",
         "score": 13.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "YTL-C3K - YTL-C3K: CW YTL CORPORATION BERHAD (CIMB) (46773K) : 公司简介",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmo2aVhUcGE1QkZ0NFVrZlNRSXVPY2l4cFZRSkpCaVR0YU1CejVDN3Q4YXgxNy11Q3B3RW85X0gteEpTUmEyOWJTZDV4Q2JWR2pVMWxiRjNIMUlVYXRkUXRPbGpxdXVraWdPTU5sSXBzbTVUYVdIMEVMS3ZFWFJIdjQwM0FCQkt6VnhaNjNLU2pJd1g5STJDSy1nb0pYbnYtVllreW5faWota3hO?oc=5",
-        "source": "Bursa Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmo2aVhUcGE1QkZ0NFVrZlNRSXVPY2l4cFZRSkpCaVR0YU1CejVDN3Q4YXgxNy11Q3B3RW85X0gteEpTUmEyOWJTZDV4Q2JWR2pVMWxiRjNIMUlVYXRkUXRPbGpxdXVraWdPTU5sSXBzbTVUYVdIMEVMS3ZFWFJIdjQwM0FCQkt6VnhaNjNLU2pJd1g5STJDSy1nb0pYbnYtVllreW5faWota3hO?oc=5\" target=\"_bl",
-        "ts": 1797537674.0,
-        "published_sgt": "2026-12-18 04:01 SGT",
-        "score": 12.5,
         "impact": "HIGH IMPACT"
       },
       {
@@ -538,12 +528,22 @@
         "published_sgt": "2026-12-18 14:38 SGT",
         "score": 10.0,
         "impact": "KEY MOVE"
+      },
+      {
+        "title": "Malaysia's vehicle sales fall 6pct in November amid revised import rules",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUlwQWFUMEhoaFRrYkUwQVhzZUs4MXljTTRRVHY2dGdMalh1M1N1TVFBbzhsN0xJMlpqX243Y2c2MmR2N3Z1cWJSRFpLZDd6c1V5TkYzNXNqU2VpcGlMQ01SazcycVU5eDNiZDViWUtOb19ScGRNZVIwSGZmRGRyQm1FLUlHWlJlRTI5a3hqRUtzU3VzNzBDVk93X3JhU09NQ2ktRVpMN1lGX1pDQlFlWnAwR3VGM3ZDbDVWX9IBwgFBVV95cUxNV2tfbXdIXzk5QUp2dmQ0OEZkZjZkWENJSjZ4RzAzalhJaU1JY3dxYS1TZTlGeGs5QXBNWXgzd3Q5eXR4VTdqRWZ2WlRudmhPVHA2dVk0SmlEeUstQVhqd1RtYkE3RU9JOUpXbDh3M0NERXV4TDQyQ0R6ZTB5QWNabUstNHVEdDE1ZndsTTlPcWNIeW9mTkhlTmdONmxqUXFTaWJVbnJPN01jOHhXNzlWSThtcXVENXl4ak9hSDFfVlo3Zw?oc=5",
+        "source": "NST Online",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUlwQWFUMEhoaFRrYkUwQVhzZUs4MXljTTRRVHY2dGdMalh1M1N1TVFBbzhsN0xJMlpqX243Y2c2MmR2N3Z1cWJSRFpLZDd6c1V5TkYzNXNqU2VpcGlMQ01SazcycVU5eDNiZDViWUtOb19ScGRNZVIwSGZmRGRyQm1FLUlHWlJlRTI5a3hqRUtzU3VzNzBDVk93X3JhU09NQ2ktRVpMN1lGX1pDQlFlWnAwR3VGM3ZDbD",
+        "ts": 1797574578.0,
+        "published_sgt": "2026-12-18 14:16 SGT",
+        "score": 10.0,
+        "impact": "KEY MOVE"
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:27 SGT"
+    "fetched_at": "2026-12-18 23:40 SGT"
   }
 }
