@@ -6,9 +6,9 @@
       {
         "key": "sp500",
         "label": "S&P 500",
-        "price": 7213.33984375,
-        "change": 16.73974609375,
-        "pct_change": 0.23260631223904898,
+        "price": 7240.9599609375,
+        "change": 44.35986328125,
+        "pct_change": 0.6164002817899648,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -19,9 +19,9 @@
       {
         "key": "nasdaq",
         "label": "Nasdaq Composite",
-        "price": 24432.29296875,
-        "change": 12.11328125,
-        "pct_change": 0.04960357132916776,
+        "price": 24557.943359375,
+        "change": 137.763671875,
+        "pct_change": 0.5641386494200014,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -32,9 +32,9 @@
       {
         "key": "dji",
         "label": "Dow Jones (DJI)",
-        "price": 49229.75,
-        "change": 255.9609375,
-        "pct_change": 0.5226488339984159,
+        "price": 49420.859375,
+        "change": 447.0703125,
+        "pct_change": 0.9128767062100341,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -45,9 +45,9 @@
       {
         "key": "gold",
         "label": "Gold (XAU/USD)",
-        "price": 3649.60009765625,
-        "change": -85.0,
-        "pct_change": -2.2760134359056026,
+        "price": 3652.699951171875,
+        "change": -81.900146484375,
+        "pct_change": -2.1930098094244057,
         "unit": "USD/oz",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -58,9 +58,9 @@
       {
         "key": "dxy",
         "label": "DXY Index",
-        "price": 106.37300109863281,
-        "change": 0.322998046875,
-        "pct_change": 0.3045714640077478,
+        "price": 106.36100006103516,
+        "change": 0.31099700927734375,
+        "pct_change": 0.2932550686731818,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -71,9 +71,9 @@
       {
         "key": "vix",
         "label": "VIX Volatility",
-        "price": 19.75,
-        "change": -0.6299991607666016,
-        "pct_change": -3.0912619563763704,
+        "price": 19.360000610351562,
+        "change": -1.019998550415039,
+        "pct_change": -5.0048998646606,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -84,9 +84,9 @@
       {
         "key": "cocoa",
         "label": "Cocoa Price",
-        "price": 5615.0,
-        "change": 217.0,
-        "pct_change": 4.020007410151908,
+        "price": 5568.0,
+        "change": 170.0,
+        "pct_change": 3.1493145609484996,
         "unit": "USD/MT",
         "decimals": 0,
         "as_of": "Close: 2026-12-18",
@@ -111,9 +111,9 @@
       {
         "key": "wti",
         "label": "WTI Crude Oil",
-        "price": 80.87000274658203,
-        "change": -0.6399993896484375,
-        "pct_change": -0.7851789631642807,
+        "price": 81.16999816894531,
+        "change": -0.34000396728515625,
+        "pct_change": -0.4171315892212786,
         "unit": "USD/bbl",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -124,9 +124,9 @@
       {
         "key": "us10y",
         "label": "US 10Y Bond Yield",
-        "price": 4.986999988555908,
-        "change": 0.015999794006347656,
-        "pct_change": 0.3218626710956597,
+        "price": 4.9830002784729,
+        "change": 0.012000083923339844,
+        "pct_change": 0.2414017995110381,
         "unit": "%",
         "decimals": 2,
         "as_of": "Close: 2026-12-18",
@@ -139,7 +139,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:05 SGT"
+    "fetched_at": "2026-12-18 23:24 SGT"
   },
   "us_news": {
     "source": "10-Source US Bank (Reuters · Bloomberg · WSJ · CNBC · FT · MarketWatch · Barron's · Yahoo · Morningstar · Economist)",
@@ -166,12 +166,12 @@
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-        "source": "CNBC Economy",
-        "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-        "ts": 1797520191.0,
-        "published_sgt": "2026-12-17 23:09 SGT",
+        "title": "ONEOK Is Down 11% From Its High. Is Its Dividend Yield a Bargain Now?",
+        "url": "https://www.tikr.com/blog/oneok-is-down-11-from-its-high-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261218-5428mprv&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "summary": "Key TakeawaysONEOK is down 11% from its early-September high. Its worst days came as crude slid, and Targa Resources and Kinder Morgan fell with it on Dec.",
+        "ts": 1797605951.0,
+        "published_sgt": "2026-12-18 22:59 SGT",
         "score": 20.0,
         "impact": "HIGH IMPACT"
       },
@@ -193,6 +193,16 @@
         "ts": 1797437677.0,
         "published_sgt": "2026-12-17 00:14 SGT",
         "score": 19.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/12/18/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-11/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "summary": "The biggest quarter in its history wasn't enough for Micron Technology (NASDAQ:MU), and the stock still fell about 8% to roughly $788 in early trading. That drop is holding back the S&amp;P 500, which slipped about 0.3% soon after the opening bell as technology lagged every other sector. For anyone ",
+        "ts": 1797606487.0,
+        "published_sgt": "2026-12-18 23:08 SGT",
+        "score": 18.5,
         "impact": "HIGH IMPACT"
       },
       {
@@ -226,23 +236,13 @@
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Repligen Corporation (RGEN) Rallied as Organic Revenue Growth Hits Upper End of Guidance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/repligen-corporation-rgen-rallied-organic-144623637.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "summary": "TimesSquare Capital Management, an equity investment management company, released its Q3 2026 investor letter for “TimesSquare Small Cap Growth Fund.” The letter can be downloaded here. U.S. equity markets were mixed in Q3 2026, driven by the Federal Reserve’s tightening cycle, rising Treasury yield",
-        "ts": 1797605183.0,
-        "published_sgt": "2026-12-18 22:46 SGT",
-        "score": 17.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-        "source": "CNBC Finance",
-        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-        "ts": 1797366866.0,
-        "published_sgt": "2026-12-16 04:34 SGT",
-        "score": 17.5,
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy",
+        "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+        "ts": 1797520191.0,
+        "published_sgt": "2026-12-17 23:09 SGT",
+        "score": 18.5,
         "impact": "HIGH IMPACT"
       }
     ],
@@ -250,7 +250,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:05 SGT"
+    "fetched_at": "2026-12-18 23:24 SGT"
   },
   "sg_market": {
     "source": "yfinance (Yahoo)",
@@ -268,9 +268,9 @@
       },
       {
         "label": "SGD/USD",
-        "price": 0.767406702041626,
-        "change": 0.00044733285903930664,
-        "pct_change": 0.058325496370957304,
+        "price": 0.7676246762275696,
+        "change": 0.0006653070449829102,
+        "pct_change": 0.08674606135811132,
         "unit": "USD",
         "decimals": 4,
         "as_of": "Close: 2026-12-18",
@@ -278,9 +278,9 @@
       },
       {
         "label": "SGD/MYR",
-        "price": 3.211899995803833,
-        "change": 0.0062999725341796875,
-        "pct_change": 0.19653021239230684,
+        "price": 3.2118000984191895,
+        "change": 0.006200075149536133,
+        "pct_change": 0.1934138727392499,
         "unit": "MYR",
         "decimals": 4,
         "as_of": "Close: 2026-12-18",
@@ -291,7 +291,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:05 SGT"
+    "fetched_at": "2026-12-18 23:24 SGT"
   },
   "sg_news": {
     "source": "10-Source SG Bank (Business Times · Edge SG · CNA · Straits Times · SGX · DealStreetAsia · Money FM · Nikkei · Bloomberg · Reuters)",
@@ -402,7 +402,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:05 SGT"
+    "fetched_at": "2026-12-18 23:24 SGT"
   },
   "my_market": {
     "source": "yfinance (Yahoo)",
@@ -433,7 +433,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:05 SGT"
+    "fetched_at": "2026-12-18 23:24 SGT"
   },
   "my_news": {
     "source": "10-Source MY Bank (The Edge · The Star · Bernama · Malaysian Reserve · NST · The Sun · Bursa MY · BNM · SC · DOSM)",
@@ -500,6 +500,16 @@
         "impact": "HIGH IMPACT"
       },
       {
+        "title": "Ringgit ends marginally lower against greenback despite BoJ's hawkish stance",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3ZlVGtGdGhuZHFtak9LT2doRjlYWEs1TG1Lc2NqUEs0aTFMbFE5U09MVE1odGJRaEpNeEpvTWx3bWdfMXA3MTQwN3FaajV4bDRobV9XaFJtRTBxNkQ0RWZKZTU5a1hxQmNpWjdPMHVQS2Ftb295T2hvTHVWREtteldSXzhGekxGLVlHaTByM3lfak9SdjRJcWVKSGV6WTZPWjJZVDV6NXZPenJlQkJyRFBFUkxWUGPSAbwBQVVfeXFMTkoxQkxvMF9yOElTODYxbXZxMU0tVmE5Q0N0S3VGaFQ3WVNiX0hvVVU2ZzRtNFJhMVM4NmU1MFhVdHI4N2N0dUU0SjY5bDA4dkdFQ2VzVnBtMVFDWXpibkRSdmRwZlQ0Wk9hRDFqTHFvNF9OcEdMeU5pSnhXNVd3UVlod3o0ZlEyNm1VYl9rOFFLZko2Y2o3Qm5SdmJZSzNfeGpBVlR2QW1UZzV1QTVzOGowc1hlck9tME84MEQ?oc=5",
+        "source": "NST Online",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3ZlVGtGdGhuZHFtak9LT2doRjlYWEs1TG1Lc2NqUEs0aTFMbFE5U09MVE1odGJRaEpNeEpvTWx3bWdfMXA3MTQwN3FaajV4bDRobV9XaFJtRTBxNkQ0RWZKZTU5a1hxQmNpWjdPMHVQS2Ftb295T2hvTHVWREtteldSXzhGekxGLVlHaTByM3lfak9SdjRJcWVKSGV6WTZPWjJZVDV6NXZPenJlQkJyRFBFUkxWUGPSAb",
+        "ts": 1797598829.0,
+        "published_sgt": "2026-12-18 21:00 SGT",
+        "score": 11.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
         "title": "Standard Chartered names Chu Kheng Sin new Malaysia CEO",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOEt0SzVFRE1QXzBFS1FleDdoaUtKY29tbWIyaGhncGdCZ0YyOVRfWDJHeUdLaFhzbFo2XzJrSmRBYU1mdlBPUXYwMmVyaWhGZGdsSHBUbWhEdzFiOTNtdG1OUXA2UXpKQkdERVVHSUNBYUdvbTgyekxiU0Vqb2RKbXEwSUpZTkRsU19YRVN3R21SLUI3SWM0OUo2VVlNS3dqTEdNamVFR3g1bTJ1Mk83NEJTQdIBuAFBVV95cUxPLUEwcFRqRzFsZ19zMmc4NnlmcW4tSTUzVWk3am1naW5iQnhCN2xlc0l5aUdQMzJOYWtybEg2MGRqN3FvamtsdS1WV2xfS0JuSVlfNml0bHVCUGhsUnVZM2taX0xiQXRwcE1fTndiNjdsSGZzTWtXazhhTWVXNXg1NHRVaDBLOGpvTUwxRUxaTlo5bkJRbEE4cThqYlJKNHBJcWtIdmxrdzJySEpoSUpYYVo4VVZTY3VR?oc=5",
         "source": "NST Online",
@@ -528,22 +538,12 @@
         "published_sgt": "2026-12-18 14:16 SGT",
         "score": 10.0,
         "impact": "KEY MOVE"
-      },
-      {
-        "title": "GE Aerospace Foundation to invest US$1mil in Malaysia's aerospace workforce training",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUzB6eGh5R29MLVZNYXNVZ3ZFdm0tekw3UG5HSXloRnNIUlFqZGNHS1QxYnlSQ09qR001RVNyVGwyalo0cHZqNGxvUjZzRTJ0cVVaRWE3NGVEa1FoelZZaVVkVjA5dlhoYUt3U1VwUk1MaTZ2RTdUOVZ5cDl0ZUVTQmxIeTVTU2Q0QTlfMzMyQW1IS3d6OWRjUWotLWc2bDhHUDZudUk0Z1VwZ3hpUXhIWV9vZkFIZ9IBuwFBVV95cUxOT3k2T0J0WVdsRlFLdV9tN2IwVFdmdGlabTUxUWdHQjM3VHo1Z1Fib3dka1dLSkxpNzd3Ym9SUmV1NVA3SGVVLWNxWG1BRUxhX1dqNlE2V0tyNEJOOG9UUGo1eTctN2RVY2pMVlZhU285TFJhMFRvZE9RZEdtWkpQSmNlUi1TTEZUbkRRRWdzWW51YS1kSEUyTDhzN3JuOF9VTjh3djl4YlVxSkVoMkw2MnB0bENmVm5jenUw?oc=5",
-        "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNUzB6eGh5R29MLVZNYXNVZ3ZFdm0tekw3UG5HSXloRnNIUlFqZGNHS1QxYnlSQ09qR001RVNyVGwyalo0cHZqNGxvUjZzRTJ0cVVaRWE3NGVEa1FoelZZaVVkVjA5dlhoYUt3U1VwUk1MaTZ2RTdUOVZ5cDl0ZUVTQmxIeTVTU2Q0QTlfMzMyQW1IS3d6OWRjUWotLWc2bDhHUDZudUk0Z1VwZ3hpUXhIWV9vZkFIZ9IBuw",
-        "ts": 1797566184.0,
-        "published_sgt": "2026-12-18 11:56 SGT",
-        "score": 10.0,
-        "impact": "KEY MOVE"
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:05 SGT"
+    "fetched_at": "2026-12-18 23:24 SGT"
   }
 }
