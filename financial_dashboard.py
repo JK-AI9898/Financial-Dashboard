@@ -1768,12 +1768,12 @@ def build_html(data: dict[str, Any]) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="build-id" content="{build_id}">
 <meta name="gh-repo" content="{gh_repo}">
-<title>Morning Market Brief — {generated_at}</title>
+<title>Financial Market Dashboard — {generated_at}</title>
 <style>{DASHBOARD_CSS}</style>
 </head>
 <body>
 <header>
-  <h1>Morning Market Brief</h1>
+  <h1>Financial Market Dashboard</h1>
   <div class="header-right">
     <span>Generated: <strong>{generated_at}</strong></span>
     <button class="btn btn-primary" type="button" data-scope="all">&#x21bb; Refresh Whole Page</button>
