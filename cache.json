@@ -268,9 +268,9 @@
       },
       {
         "label": "SGD/USD",
-        "price": 0.7676246762275696,
-        "change": 0.0006653070449829102,
-        "pct_change": 0.08674606135811132,
+        "price": 0.767406702041626,
+        "change": 0.00044733285903930664,
+        "pct_change": 0.058325496370957304,
         "unit": "USD",
         "decimals": 4,
         "as_of": "Close: 2026-12-18",
@@ -278,9 +278,9 @@
       },
       {
         "label": "SGD/MYR",
-        "price": 3.2118000984191895,
-        "change": 0.006200075149536133,
-        "pct_change": 0.1934138727392499,
+        "price": 3.2114999294281006,
+        "change": 0.005899906158447266,
+        "pct_change": 0.18404997865047024,
         "unit": "MYR",
         "decimals": 4,
         "as_of": "Close: 2026-12-18",
@@ -291,7 +291,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-18 23:24 SGT"
+    "fetched_at": "2026-12-18 23:32 SGT"
   },
   "sg_news": {
     "source": "10-Source SG Bank (Business Times · Edge SG · CNA · Straits Times · SGX · DealStreetAsia · Money FM · Nikkei · Bloomberg · Reuters)",
