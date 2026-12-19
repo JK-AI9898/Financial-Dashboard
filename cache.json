@@ -139,7 +139,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-19 11:03 SGT"
+    "fetched_at": "2026-12-19 11:15 SGT"
   },
   "us_news": {
     "source": "10-Source US Bank (Reuters · Bloomberg · WSJ · CNBC · FT · MarketWatch · Barron's · Yahoo · Morningstar · Economist)",
@@ -250,7 +250,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-19 11:03 SGT"
+    "fetched_at": "2026-12-19 11:15 SGT"
   },
   "sg_market": {
     "source": "yfinance (Yahoo)",
@@ -291,7 +291,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-19 11:03 SGT"
+    "fetched_at": "2026-12-19 11:15 SGT"
   },
   "sg_news": {
     "source": "10-Source SG Bank (Business Times · Edge SG · CNA · Straits Times · SGX · DealStreetAsia · Money FM · Nikkei · Bloomberg · Reuters)",
@@ -358,6 +358,16 @@
         "impact": "HIGH IMPACT"
       },
       {
+        "title": "DIVIDEND Announced on 2026-11-05",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41TllUUXJoVFBJTTVhNVA5WUdRWThJYmJOUkFRdDg3V290cmNudzd2Z3VuWE51Nzh6aVVKUnhIMXlraEE5N2p5QVlCck8zZXduYjZzX1NvWUQ0VlIzcU1NRlRXRQ?oc=5",
+        "source": "Singapore Exchange (SGX)",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE41TllUUXJoVFBJTTVhNVA5WUdRWThJYmJOUkFRdDg3V290cmNudzd2Z3VuWE51Nzh6aVVKUnhIMXlraEE5N2p5QVlCck8zZXduYjZzX1NvWUQ0VlIzcU1NRlRXRQ?oc=5\" target=\"_blank\">DIVIDEND Announced on 2026-11-05</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Singapore Exchange (SGX",
+        "ts": 1797482880.0,
+        "published_sgt": "2026-12-17 12:48 SGT",
+        "score": 14.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
         "title": "Singapore banks suffer US$44 billion rout on AI lending fears",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWlBCOF9YMnRmQ212dnRENVE4NmxuX1ZFQjR5ZjNvS3VJR2RTT3YxU0RIZUxnbzVicUpkY0RTMVItMTdvUFNCenZod0RZMnJpWmFIay1ZSVgtdlpGN0NrYmdWNDBYS3M3SXYzaU15OEpBX2pTWWp5VktTUUpUZEpDM3JzWGhQUEpWMGVObkk3RDFGOUNjNmFFTnU5U3VVWU01eXNQcnZEZ2ZtR0Q1d3luSVFHM2F2MHlmcXZpMFVHU09fUQ?oc=5",
         "source": "The Business Times",
@@ -386,23 +396,13 @@
         "published_sgt": "2026-12-18 12:50 SGT",
         "score": 13.5,
         "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "US open to tariff relief for Singapore if it puts in place ‘certain measures’: PM Wong",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNanVpb1VBYUpPSC1EQkljSXlDNmllWFVyVkNyMnU4aUdZd3A1bmVyUU1PdjB0UWRPei1oVFpGRV9pak9FblREeUx6MXhIYlNEVzRXYWFJVzVsZWZyVVg1VGRMc3lqcEgxMnhhM0lEQXB0a0FpVmNzOVdobXJDRFJYUkpDS1A1XzcxeEdGamV2ZV85Uzd3ZjYyVzFQdlJheG1NNjhPN1VxWjZualdrVmx0YUNKUUs4ZUxfXzFsZQ?oc=5",
-        "source": "The Business Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNanVpb1VBYUpPSC1EQkljSXlDNmllWFVyVkNyMnU4aUdZd3A1bmVyUU1PdjB0UWRPei1oVFpGRV9pak9FblREeUx6MXhIYlNEVzRXYWFJVzVsZWZyVVg1VGRMc3lqcEgxMnhhM0lEQXB0a0FpVmNzOVdobXJDRFJYUkpDS1A1XzcxeEdGamV2ZV85Uzd3ZjYyVzFQdlJheG1NNjhPN1VxWjZualdrVmx0YUNKUUs4ZUxfXz",
-        "ts": 1797566400.0,
-        "published_sgt": "2026-12-18 12:00 SGT",
-        "score": 13.5,
-        "impact": "HIGH IMPACT"
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-19 11:03 SGT"
+    "fetched_at": "2026-12-19 11:16 SGT"
   },
   "my_market": {
     "source": "yfinance (Yahoo)",
@@ -433,7 +433,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-19 11:03 SGT"
+    "fetched_at": "2026-12-19 11:16 SGT"
   },
   "my_news": {
     "source": "10-Source MY Bank (The Edge · The Star · Bernama · Malaysian Reserve · NST · The Sun · Bursa MY · BNM · SC · DOSM)",
@@ -500,16 +500,6 @@
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "DPHARMA-C14 - DPHARMA-C14: CW DUOPHARMA BIOTECH BERHAD (CIMB) (714814) : 公司简介",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUktlQjRzT29zRXFudVNNSVlOV3Rra0dIcWk4ZE55b2tOVDFUdnpVcHJhdnVraG5BSW9adGNjaUY4Um41WmZRdjdiT3I0SFNMYl9FQzJ0WlEzREZteGFvSWZEVjVQaVVRQTZoczMxcXJiZThYVFBRMjJMRjgwNWFjVzFYTnR6MW1kS3Y0eDRzMEc1WDFGLVY3ckpBUFZLU2pWdmdUcHhkSU9RVlY4?oc=5",
-        "source": "Bursa Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOUktlQjRzT29zRXFudVNNSVlOV3Rra0dIcWk4ZE55b2tOVDFUdnpVcHJhdnVraG5BSW9adGNjaUY4Um41WmZRdjdiT3I0SFNMYl9FQzJ0WlEzREZteGFvSWZEVjVQaVVRQTZoczMxcXJiZThYVFBRMjJMRjgwNWFjVzFYTnR6MW1kS3Y0eDRzMEc1WDFGLVY3ckpBUFZLU2pWdmdUcHhkSU9RVlY4?oc=5\" target=\"_bl",
-        "ts": 1797535694.0,
-        "published_sgt": "2026-12-18 03:28 SGT",
-        "score": 11.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
         "title": "CAMADIV - CHINAAMC ASIA HIGH DIVIDEND ETF (0841EA) : 公司简介",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1FiaERiT29HTWU5NUkzTVVwbk40Yzc3NVdtQ3h0VlNVSWNEVW1iUU5BYlBsdnJyMTN6UzdRWFk2LXdZRUFqdldYUHM5Z0xrLTBFSEpmNEFDQTlueTZ5bG9xSWp4cThUX29PRmpzNS1LYkFJLURkbDJ0UUZ3cEU0b2ZzYTlkYXpiTVJTT2tJRUpTbXpDUlNJakJoMGQzSVVORXVndHBTZU5nZW5x?oc=5",
         "source": "Bursa Malaysia",
@@ -538,12 +528,22 @@
         "published_sgt": "2026-12-18 20:51 SGT",
         "score": 10.0,
         "impact": "KEY MOVE"
+      },
+      {
+        "title": "Pos Malaysia’s aviation unit secures RM30 mil loan to fund working capital",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoRE1aY0U1c0VzMDdodGJvSTlGbnJ6TTNHMS11OEUya3BxRGJRRURHdEVSRWExbi1pNTRGS0RxTUowZURlRTZjYW15a25Genpf?oc=5",
+        "source": "The Edge Malaysia",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoRE1aY0U1c0VzMDdodGJvSTlGbnJ6TTNHMS11OEUya3BxRGJRRURHdEVSRWExbi1pNTRGS0RxTUowZURlRTZjYW15a25Genpf?oc=5\" target=\"_blank\">Pos Malaysia’s aviation unit secures RM30 mil loan to fund working capital</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Edg",
+        "ts": 1797595938.0,
+        "published_sgt": "2026-12-18 20:12 SGT",
+        "score": 10.0,
+        "impact": "KEY MOVE"
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-19 11:03 SGT"
+    "fetched_at": "2026-12-19 11:16 SGT"
   }
 }
