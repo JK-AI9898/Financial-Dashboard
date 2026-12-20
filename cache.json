@@ -176,6 +176,26 @@
         "impact": "HIGH IMPACT"
       },
       {
+        "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
+        "source": "WSJ",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VV",
+        "ts": 1797675139.0,
+        "published_sgt": "2026-12-19 18:12 SGT",
+        "score": 15.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash",
+        "url": "https://247wallst.com/personal-finance/2026/12/20/billionaire-ray-dalio-called-gold-risk-reducing-and-return-enhancing-in-2019-100000-in-gold-then-is-now-about-252000-and-it-barely-slipped-in-the-2020-crash/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "summary": "In July 2019, Ray Dalio wrote that adding gold would be both risk-reducing and return-enhancing. $100,000 in gold that week grew to about $252,000 by the Dec. 17, 2026 close, and gold held up in the 2020 crash and in 2022.",
+        "ts": 1797810240.0,
+        "published_sgt": "2026-12-21 07:44 SGT",
+        "score": 15.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
         "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
         "url": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html?.tsrc=rss",
         "source": "Yahoo Finance",
@@ -224,33 +244,13 @@
         "published_sgt": "2026-12-14 19:07 SGT",
         "score": 15.0,
         "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-defensive-stocks-investors-200556794.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "summary": "Rising interest rates, stickier inflation and a live geopolitical shock around oil prices have pushed many investors to rethink how exposed their portfolios are to another rough patch for markets. Some are hunting for companies that might hold up better if growth stocks come under pressure again. Th",
-        "ts": 1797797156.0,
-        "published_sgt": "2026-12-21 04:05 SGT",
-        "score": 14.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-        "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-        "source": "CNBC Economy",
-        "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-        "ts": 1797465661.0,
-        "published_sgt": "2026-12-17 08:01 SGT",
-        "score": 14.5,
-        "impact": "HIGH IMPACT"
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 07:24 SGT"
+    "fetched_at": "2026-12-21 07:50 SGT"
   },
   "sg_market": {
     "source": "yfinance (Yahoo)",
