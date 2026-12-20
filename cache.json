@@ -45,9 +45,9 @@
       {
         "key": "gold",
         "label": "Gold (XAU/USD)",
-        "price": 3686.89990234375,
-        "change": 9.0,
-        "pct_change": 0.24470486524836443,
+        "price": 3685.39990234375,
+        "change": 7.5,
+        "pct_change": 0.2039207210403037,
         "unit": "USD/oz",
         "decimals": 2,
         "as_of": "Close: 2026-12-20",
@@ -58,9 +58,9 @@
       {
         "key": "dxy",
         "label": "DXY Index",
-        "price": 106.39600372314453,
-        "change": 0.1060028076171875,
-        "pct_change": 0.09972980214896406,
+        "price": 106.36199951171875,
+        "change": 0.07199859619140625,
+        "pct_change": 0.06773788274649299,
         "unit": "",
         "decimals": 2,
         "as_of": "Close: 2026-12-20",
@@ -111,9 +111,9 @@
       {
         "key": "wti",
         "label": "WTI Crude Oil",
-        "price": 81.01000213623047,
-        "change": -0.23999786376953125,
-        "pct_change": -0.2953819861778846,
+        "price": 81.11000061035156,
+        "change": -0.1399993896484375,
+        "pct_change": -0.17230694110576922,
         "unit": "USD/bbl",
         "decimals": 2,
         "as_of": "Close: 2026-12-20",
@@ -139,7 +139,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 07:23 SGT"
+    "fetched_at": "2026-12-21 07:53 SGT"
   },
   "us_news": {
     "source": "10-Source US Bank (Reuters · Bloomberg · WSJ · CNBC · FT · MarketWatch · Barron's · Yahoo · Morningstar · Economist)",
