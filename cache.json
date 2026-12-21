@@ -258,32 +258,32 @@
     "items": [
       {
         "label": "Straits Times Index (STI)",
-        "price": 4705.43017578125,
-        "change": 17.580078125,
-        "pct_change": 0.3750136578340972,
+        "price": 4774.39013671875,
+        "change": 68.9599609375,
+        "pct_change": 1.4655399902103632,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-18",
+        "as_of": "Close: 2026-12-21",
         "tag": "yfinance (^STI)"
       },
       {
         "label": "SGD/USD",
-        "price": 0.7677071690559387,
-        "change": -0.0010505318641662598,
-        "pct_change": -0.1366531825188752,
+        "price": 0.7684032917022705,
+        "change": -0.00035440921783447266,
+        "pct_change": -0.04610155025572947,
         "unit": "USD",
         "decimals": 4,
-        "as_of": "Close: 2026-12-20",
+        "as_of": "Close: 2026-12-21",
         "tag": "yfinance (SGDUSD=X)"
       },
       {
         "label": "SGD/MYR",
-        "price": 3.212419033050537,
-        "change": 0.006819009780883789,
-        "pct_change": 0.21272179097155497,
+        "price": 3.2172000408172607,
+        "change": 0.004781007766723633,
+        "pct_change": 0.14882889553121445,
         "unit": "MYR",
         "decimals": 4,
-        "as_of": "Close: 2026-12-18",
+        "as_of": "Close: 2026-12-21",
         "tag": "yfinance (SGDMYR=X)"
       }
     ],
@@ -291,7 +291,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 07:24 SGT"
+    "fetched_at": "2026-12-21 22:11 SGT"
   },
   "sg_news": {
     "source": "10-Source SG Bank (Business Times · Edge SG · CNA · Straits Times · SGX · DealStreetAsia · Money FM · Nikkei · Bloomberg · Reuters)",
